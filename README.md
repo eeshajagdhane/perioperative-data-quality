@@ -47,7 +47,7 @@ There are **12 case-level** and **11 signal-level** rules. Each has an ID, a thr
 
 | Root cause | Example finding | Suggested fix |
 |---|---|---|
-| **Sensor or line artifact** | Transducer reading at or near zero in 396/400 cases; line flushes > 200 mmHg in 345; non-pulsatile pressure in 313 | Automated artifact filter with an alert for flat, zero or spiking arterial lines |
+| **Sensor or line artifact** | Transducer reading at or near zero in 396/400 cases; line flushes > 200 mmHg in 345; non-pulsatile pressure in 313 | Validation check at data ingestion that flags flat, zero or spiking arterial values |
 | **Data-entry or input error** | 52 adult cases where the operation ends after anesthesia ends; 13 coded ASA VI, 9 of them from one subject with repeated operations | Validation ranges and start-before-end checks at entry |
 | **Missing data** | ASA class missing in 132 adult cases; arterial gaps ≥ 60 s during monitoring in 79 cohort cases | Mandatory fields at entry; documented reasons for monitoring gaps |
 | **Out-of-window recording** | Arterial readings before induction or after emergence in 184 cases | Store anesthesia markers with the signal; restrict metrics to that window |
@@ -71,11 +71,11 @@ Under the original rules, hypotension incidence would have been 91.8% instead of
 
 ![Time with MAP < 65](outputs/figures/fig3_time_map_lt65.png)
 
-**Model:** a multivariable logistic regression (n = 363, 278 events, max VIF 1.21, apparent AUC 0.774).
+**Model:** a multivariable logistic regression (n = 363, 278 events, 85 non-events, max VIF 1.21, AUC 0.774 (apparent, not validated)).
 - **Associated with higher odds of hypotension:**
   - Older age: OR 1.47 per 10 years (95% CI 1.21–1.78).
   - Longer anesthesia: OR 1.58 per hour (95% CI 1.30–1.92). This association is partly expected, because a cumulative-time outcome gives longer cases more chances to cross the threshold.
-- **Under a stricter ≥ 10-min definition:** preoperative hypertension was also associated (OR 2.35, 95% CI 1.43–3.86).
+- **Preoperative hypertension:** its CI crossed 1 under the main definition (OR 1.85, 95% CI 0.97–3.54). It excluded 1 only under the stricter definitions: OR 2.07 (1.23–3.48) at ≥ 5 min and OR 2.35 (1.43–3.86) at ≥ 10 min. This is a sensitivity-analysis result, not a main finding.
 
 ![Forest plot](outputs/figures/fig4_forest_plot.png)
 

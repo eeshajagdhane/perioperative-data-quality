@@ -126,7 +126,7 @@ Related variables:
 - preoperative hypertension;
 - anesthesia duration (per 60 min).
 
-Predictors were chosen before fitting. They are routinely recorded case characteristics, and the model was limited to about one predictor per 10 events in the smaller outcome group. Early MAP was excluded because it is measured inside the outcome window.
+Predictors were chosen before fitting. They are routinely recorded case characteristics, and the model was limited to about one predictor per 10 events in the smaller outcome group. With 85 non-events and 7 predictors, that gives about 12 events per variable; the smaller class is the limiting count. Early MAP was excluded because it is measured inside the outcome window.
 
 The analysis was complete-case: 14 cases were missing ASA class, leaving n = 363 (278 with hypotension, 85 without). Collinearity was assessed with variance inflation factors (maximum 1.21). Results are odds ratios with 95% Wald confidence intervals, McFadden pseudo-R² and apparent AUC (no held-out validation).
 

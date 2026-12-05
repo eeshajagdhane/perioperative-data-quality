@@ -40,8 +40,8 @@ MISSING = "Missing data"
 WINDOW = "Out-of-window recording"
 
 SOLUTIONS = {
-    ARTIFACT: "Run an automated artifact filter at the monitor or warehouse level and alert "
-              "staff when the arterial line reads impossible, flat or spiking values.",
+    ARTIFACT: "Add a validation check at data ingestion that flags impossible, flat or "
+              "spiking arterial values before the data are used for analysis.",
     INPUT: "Add hard validation ranges and start-before-end checks to the entry form so "
            "impossible values and inconsistent timestamps cannot be saved.",
     MISSING: "Make key fields (ASA class, demographics) mandatory at entry and report "

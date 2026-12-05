@@ -35,7 +35,7 @@ ROOT_CAUSE_COLORS = {          # validated categorical palette (colour-blind saf
 }
 
 REASONING = {
-    qr.ARTIFACT: "Values a living patient cannot have (MAP <= 0, HR > 250), values frozen for minutes, "
+    qr.ARTIFACT: "Values that are not physically plausible as sustained readings (MAP < 20, HR > 250), values frozen for minutes, "
                  "or jumps no circulation can make in 2 s point to the measuring system: an arterial line "
                  "being zeroed, flushed, clamped or disconnected, or ECG noise (e.g. electrocautery).",
     qr.INPUT: "These fields are typed or charted by people. A value outside a physically possible "
