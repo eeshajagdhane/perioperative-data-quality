@@ -1,0 +1,7 @@
+s01_lower_bound_mmHg,s11_applied,n_included,hypotension_pct,median_map_lt65_min,median_early_map,p25_early_map
+0.5,True,377,83.8,8.8,75.0,57.0
+10.0,True,377,80.6,8.0,80.0,64.5
+20.0,True,377,77.2,7.5,82.0,69.0
+30.0,True,377,74.8,7.5,83.0,73.0
+20.0,False,377,81.4,8.0,81.0,69.0
+0.5,False,377,91.8,10.5,65.0,9.0

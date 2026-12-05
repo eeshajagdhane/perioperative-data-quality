@@ -1,0 +1,10 @@
+{
+  "outcome": "hypotension",
+  "n": 363,
+  "events": 278,
+  "non_events": 85,
+  "pseudo_r2_mcfadden": 0.154,
+  "auc_apparent": 0.774,
+  "converged": true,
+  "events_per_variable": 12.1
+}

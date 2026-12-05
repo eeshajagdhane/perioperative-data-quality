@@ -1,0 +1,23 @@
+variable,level,n,pct
+sex,M,215,57.0
+sex,F,162,43.0
+asa,2.0,233,61.8
+asa,1.0,75,19.9
+asa,3.0,53,14.1
+asa,,14,3.7
+asa,4.0,2,0.5
+emop,0,326,86.5
+emop,1,51,13.5
+preop_htn,0,228,60.5
+preop_htn,1,149,39.5
+preop_dm,0,327,86.7
+preop_dm,1,50,13.3
+department,General surgery,224,59.4
+department,Thoracic surgery,122,32.4
+department,Gynecology,23,6.1
+department,Urology,8,2.1
+approach,Videoscopic,193,51.2
+approach,Open,158,41.9
+approach,Robotic,26,6.9
+hypotension,1.0,291,77.2
+hypotension,0.0,86,22.8

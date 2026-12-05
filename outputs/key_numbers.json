@@ -1,0 +1,95 @@
+{
+  "vitaldb_cases": 6388,
+  "eligible_cases": 3654,
+  "cohort_cases": 400,
+  "adult_cases_checked": 6331,
+  "n_case_rules": 12,
+  "n_signal_rules": 11,
+  "adult_missing_asa": 132,
+  "adult_op_outside_window": 52,
+  "adult_asa6": 13,
+  "signal_cases_flagged": {
+    "S01": 396,
+    "S02": 345,
+    "S03": 0,
+    "S04": 51,
+    "S05": 68,
+    "S06": 370,
+    "S07": 189,
+    "S08": 79,
+    "S09": 120,
+    "S10": 184,
+    "S11": 313
+  },
+  "signal_rows_flagged": {
+    "S01": 149691,
+    "S02": 20440,
+    "S03": 0,
+    "S04": 8645,
+    "S05": 7013,
+    "S06": 3331,
+    "S07": 1043,
+    "S08": 16583,
+    "S09": 97380,
+    "S10": 25746,
+    "S11": 7396
+  },
+  "art_values_removed": 197211,
+  "median_artifact_pct_per_case": 7.2,
+  "included_cases": 377,
+  "flagged_out_cases": 23,
+  "hypotension_n": 291,
+  "hypotension_pct": 77.2,
+  "median_min_lt65": 7.5,
+  "iqr_min_lt65": [
+    1.3,
+    22.4
+  ],
+  "median_pct_time_lt65": 4.4,
+  "model": {
+    "outcome": "hypotension",
+    "n": 363,
+    "events": 278,
+    "non_events": 85,
+    "pseudo_r2_mcfadden": 0.154,
+    "auc_apparent": 0.774,
+    "converged": true,
+    "events_per_variable": 12.1
+  },
+  "or_age_10y": {
+    "or": 1.47,
+    "ci_low": 1.21,
+    "ci_high": 1.78,
+    "p": 0.0001
+  },
+  "or_duration_60min": {
+    "or": 1.58,
+    "ci_low": 1.3,
+    "ci_high": 1.92,
+    "p": 0.0
+  },
+  "or_preop_htn": {
+    "or": 1.85,
+    "ci_low": 0.97,
+    "ci_high": 3.54,
+    "p": 0.0632
+  },
+  "or_preop_htn_10min_def": {
+    "or": 2.35,
+    "ci_low": 1.43,
+    "ci_high": 3.86,
+    "p": 0.0007
+  },
+  "or_duration_10min_def": {
+    "or": 1.42,
+    "ci_low": 1.24,
+    "ci_high": 1.64,
+    "p": 0.0
+  },
+  "asa6_top_subject_cases": 9,
+  "max_vif": 1.21,
+  "hypotension_pct_if_s01_bound_0": 83.8,
+  "hypotension_pct_without_s11": 81.4,
+  "hypotension_pct_original_rules": 91.8,
+  "p25_early_map_original_rules": 9.0
+}

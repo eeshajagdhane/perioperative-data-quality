@@ -1,0 +1,8 @@
+Predictor,Odds ratio,95% CI,p-value
+Age (per 10 years),1.47,1.21–1.78,<0.001
+Male sex,1.03,0.59–1.80,0.924
+BMI (per 5 kg/m²),1.06,0.74–1.51,0.747
+ASA class ≥ 3,0.60,0.28–1.32,0.204
+Emergency surgery,0.95,0.42–2.16,0.908
+Preoperative hypertension,1.85,0.97–3.54,0.063
+Anesthesia duration (per 60 min),1.58,1.30–1.92,<0.001

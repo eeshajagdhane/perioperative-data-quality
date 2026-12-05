@@ -1,0 +1,12 @@
+rule_id,variable,action,values_changed,cases
+BUF,art_mbp,set to missing,11563,376
+S01,art_mbp,set to missing,149691,396
+S02,art_mbp,set to missing,20440,345
+S04,hr,set to missing,8645,51
+S05,art_mbp,set to missing,7005,68
+S06,art_mbp,set to missing,2134,341
+S07,hr,set to missing,1043,189
+S08,art_mbp,left missing (no interpolation),17203,80
+S09,art_mbp,left missing (no interpolation),97652,121
+S10,art_mbp,excluded from intraoperative metrics,25746,184
+S11,art_mbp,set to missing,6378,300

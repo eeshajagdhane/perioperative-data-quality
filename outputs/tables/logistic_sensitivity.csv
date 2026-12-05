@@ -1,0 +1,22 @@
+outcome_definition,predictor,label,odds_ratio,ci_low,ci_high,p_value,n,events
+>= 1 min (primary),age_10y,Age (per 10 years),1.4697,1.2108,1.7838,0.0001,363,278
+>= 1 min (primary),sex_male,Male sex,1.0278,0.586,1.8025,0.9239,363,278
+>= 1 min (primary),bmi_5,BMI (per 5 kg/m²),1.0603,0.7428,1.5135,0.7472,363,278
+>= 1 min (primary),asa_ge3,ASA class ≥ 3,0.6022,0.2756,1.316,0.2036,363,278
+>= 1 min (primary),emop,Emergency surgery,0.9526,0.4194,2.1639,0.9077,363,278
+>= 1 min (primary),preop_htn,Preoperative hypertension,1.8492,0.9667,3.5375,0.0632,363,278
+>= 1 min (primary),duration_60min,Anesthesia duration (per 60 min),1.5798,1.2992,1.9211,0.0,363,278
+>= 5 min,age_10y,Age (per 10 years),1.3221,1.1171,1.5648,0.0012,363,213
+>= 5 min,sex_male,Male sex,0.7641,0.4693,1.2442,0.2794,363,213
+>= 5 min,bmi_5,BMI (per 5 kg/m²),0.8534,0.622,1.1709,0.326,363,213
+>= 5 min,asa_ge3,ASA class ≥ 3,0.6462,0.3333,1.2529,0.1962,363,213
+>= 5 min,emop,Emergency surgery,0.7836,0.3768,1.6297,0.5139,363,213
+>= 5 min,preop_htn,Preoperative hypertension,2.0708,1.2326,3.4791,0.006,363,213
+>= 5 min,duration_60min,Anesthesia duration (per 60 min),1.4813,1.2713,1.7259,0.0,363,213
+>= 10 min,age_10y,Age (per 10 years),1.177,0.9967,1.3898,0.0547,363,165
+>= 10 min,sex_male,Male sex,1.1157,0.695,1.7913,0.6503,363,165
+>= 10 min,bmi_5,BMI (per 5 kg/m²),0.8745,0.6356,1.2032,0.41,363,165
+>= 10 min,asa_ge3,ASA class ≥ 3,0.7948,0.4155,1.5201,0.4875,363,165
+>= 10 min,emop,Emergency surgery,0.7756,0.3674,1.6372,0.505,363,165
+>= 10 min,preop_htn,Preoperative hypertension,2.3528,1.4322,3.865,0.0007,363,165
+>= 10 min,duration_60min,Anesthesia duration (per 60 min),1.4247,1.2399,1.6371,0.0,363,165

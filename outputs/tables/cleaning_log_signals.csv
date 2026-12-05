@@ -1,0 +1,2452 @@
+caseid,rule_id,variable,action,n_values
+28,S01,art_mbp,set to missing,110
+28,S02,art_mbp,set to missing,49
+28,BUF,art_mbp,set to missing,45
+28,S06,art_mbp,set to missing,14
+28,S11,art_mbp,set to missing,47
+28,S04,hr,set to missing,109
+28,S07,hr,set to missing,6
+28,S09,art_mbp,left missing (no interpolation),75
+46,S01,art_mbp,set to missing,362
+46,S02,art_mbp,set to missing,13
+46,BUF,art_mbp,set to missing,18
+46,S05,art_mbp,set to missing,37
+46,S06,art_mbp,set to missing,8
+46,S11,art_mbp,set to missing,18
+46,S07,hr,set to missing,9
+46,S10,art_mbp,excluded from intraoperative metrics,6
+51,S01,art_mbp,set to missing,441
+51,BUF,art_mbp,set to missing,12
+51,S06,art_mbp,set to missing,3
+51,S11,art_mbp,set to missing,23
+51,S07,hr,set to missing,2
+52,S01,art_mbp,set to missing,217
+52,BUF,art_mbp,set to missing,10
+52,S06,art_mbp,set to missing,4
+52,S11,art_mbp,set to missing,20
+55,S01,art_mbp,set to missing,507
+55,S02,art_mbp,set to missing,226
+55,BUF,art_mbp,set to missing,74
+55,S05,art_mbp,set to missing,74
+55,S06,art_mbp,set to missing,18
+55,S11,art_mbp,set to missing,44
+56,S01,art_mbp,set to missing,451
+56,S02,art_mbp,set to missing,44
+56,BUF,art_mbp,set to missing,47
+56,S06,art_mbp,set to missing,18
+56,S07,hr,set to missing,2
+56,S10,art_mbp,excluded from intraoperative metrics,65
+70,S01,art_mbp,set to missing,1041
+70,S02,art_mbp,set to missing,34
+70,BUF,art_mbp,set to missing,31
+70,S06,art_mbp,set to missing,2
+70,S11,art_mbp,set to missing,22
+70,S07,hr,set to missing,2
+74,S01,art_mbp,set to missing,1228
+74,S02,art_mbp,set to missing,80
+74,BUF,art_mbp,set to missing,45
+74,S05,art_mbp,set to missing,101
+74,S06,art_mbp,set to missing,11
+74,S11,art_mbp,set to missing,94
+74,S07,hr,set to missing,1
+74,S10,art_mbp,excluded from intraoperative metrics,188
+84,S01,art_mbp,set to missing,284
+84,BUF,art_mbp,set to missing,2
+84,S06,art_mbp,set to missing,6
+84,S11,art_mbp,set to missing,19
+84,S10,art_mbp,excluded from intraoperative metrics,86
+87,S01,art_mbp,set to missing,4
+87,S02,art_mbp,set to missing,44
+87,BUF,art_mbp,set to missing,37
+87,S06,art_mbp,set to missing,10
+87,S11,art_mbp,set to missing,3
+87,S07,hr,set to missing,1
+104,S01,art_mbp,set to missing,659
+104,S02,art_mbp,set to missing,2
+104,BUF,art_mbp,set to missing,15
+104,S05,art_mbp,set to missing,139
+104,S06,art_mbp,set to missing,13
+104,S11,art_mbp,set to missing,1
+104,S07,hr,set to missing,4
+104,S08,art_mbp,left missing (no interpolation),175
+104,S10,art_mbp,excluded from intraoperative metrics,55
+114,S01,art_mbp,set to missing,320
+114,S02,art_mbp,set to missing,13
+114,BUF,art_mbp,set to missing,22
+114,S06,art_mbp,set to missing,12
+114,S11,art_mbp,set to missing,2
+114,S07,hr,set to missing,1
+114,S09,art_mbp,left missing (no interpolation),85
+124,S02,art_mbp,set to missing,24
+124,BUF,art_mbp,set to missing,16
+124,S06,art_mbp,set to missing,1
+124,S11,art_mbp,set to missing,51
+124,S07,hr,set to missing,3
+124,S09,art_mbp,left missing (no interpolation),694
+130,S01,art_mbp,set to missing,1269
+130,S02,art_mbp,set to missing,69
+130,BUF,art_mbp,set to missing,24
+130,S05,art_mbp,set to missing,36
+130,S06,art_mbp,set to missing,5
+130,S11,art_mbp,set to missing,1
+130,S07,hr,set to missing,3
+148,S01,art_mbp,set to missing,101
+148,S02,art_mbp,set to missing,34
+148,BUF,art_mbp,set to missing,34
+148,S06,art_mbp,set to missing,8
+148,S11,art_mbp,set to missing,68
+166,S01,art_mbp,set to missing,913
+166,S02,art_mbp,set to missing,98
+166,BUF,art_mbp,set to missing,41
+166,S06,art_mbp,set to missing,8
+166,S04,hr,set to missing,35
+166,S09,art_mbp,left missing (no interpolation),77
+166,S10,art_mbp,excluded from intraoperative metrics,141
+181,S01,art_mbp,set to missing,129
+181,S02,art_mbp,set to missing,11
+181,BUF,art_mbp,set to missing,23
+181,S05,art_mbp,set to missing,32
+181,S06,art_mbp,set to missing,4
+181,S11,art_mbp,set to missing,1
+181,S07,hr,set to missing,2
+181,S09,art_mbp,left missing (no interpolation),235
+199,S01,art_mbp,set to missing,1122
+199,BUF,art_mbp,set to missing,8
+199,S06,art_mbp,set to missing,1
+199,S11,art_mbp,set to missing,8
+199,S07,hr,set to missing,1
+199,S10,art_mbp,excluded from intraoperative metrics,260
+206,S01,art_mbp,set to missing,914
+206,S02,art_mbp,set to missing,13
+206,BUF,art_mbp,set to missing,19
+206,S09,art_mbp,left missing (no interpolation),40
+232,S01,art_mbp,set to missing,728
+232,S02,art_mbp,set to missing,31
+232,BUF,art_mbp,set to missing,46
+232,S06,art_mbp,set to missing,6
+232,S11,art_mbp,set to missing,16
+232,S04,hr,set to missing,4
+232,S07,hr,set to missing,1
+239,S01,art_mbp,set to missing,435
+239,S02,art_mbp,set to missing,21
+239,BUF,art_mbp,set to missing,22
+239,S11,art_mbp,set to missing,1
+239,S07,hr,set to missing,1
+239,S10,art_mbp,excluded from intraoperative metrics,335
+246,S01,art_mbp,set to missing,70
+246,S02,art_mbp,set to missing,10
+246,BUF,art_mbp,set to missing,9
+246,S06,art_mbp,set to missing,2
+246,S11,art_mbp,set to missing,4
+246,S07,hr,set to missing,1
+256,S01,art_mbp,set to missing,316
+256,S02,art_mbp,set to missing,35
+256,BUF,art_mbp,set to missing,23
+256,S06,art_mbp,set to missing,1
+256,S11,art_mbp,set to missing,38
+256,S09,art_mbp,left missing (no interpolation),55
+256,S10,art_mbp,excluded from intraoperative metrics,194
+272,S01,art_mbp,set to missing,388
+272,S02,art_mbp,set to missing,15
+272,BUF,art_mbp,set to missing,15
+272,S06,art_mbp,set to missing,2
+272,S11,art_mbp,set to missing,12
+272,S04,hr,set to missing,53
+272,S07,hr,set to missing,1
+295,S01,art_mbp,set to missing,203
+295,S02,art_mbp,set to missing,54
+295,BUF,art_mbp,set to missing,41
+295,S06,art_mbp,set to missing,5
+295,S11,art_mbp,set to missing,1
+295,S07,hr,set to missing,1
+302,S01,art_mbp,set to missing,175
+302,S09,art_mbp,left missing (no interpolation),3310
+302,S10,art_mbp,excluded from intraoperative metrics,175
+308,S01,art_mbp,set to missing,274
+308,S02,art_mbp,set to missing,88
+308,BUF,art_mbp,set to missing,38
+308,S06,art_mbp,set to missing,4
+308,S11,art_mbp,set to missing,64
+319,S01,art_mbp,set to missing,597
+319,S02,art_mbp,set to missing,16
+319,BUF,art_mbp,set to missing,22
+319,S06,art_mbp,set to missing,2
+319,S07,hr,set to missing,1
+319,S08,art_mbp,left missing (no interpolation),234
+325,S01,art_mbp,set to missing,183
+325,S02,art_mbp,set to missing,28
+325,BUF,art_mbp,set to missing,14
+325,S06,art_mbp,set to missing,3
+325,S11,art_mbp,set to missing,19
+325,S07,hr,set to missing,11
+325,S09,art_mbp,left missing (no interpolation),192
+325,S10,art_mbp,excluded from intraoperative metrics,47
+326,S01,art_mbp,set to missing,169
+326,S07,hr,set to missing,8
+326,S09,art_mbp,left missing (no interpolation),3901
+326,S10,art_mbp,excluded from intraoperative metrics,169
+345,S01,art_mbp,set to missing,860
+345,S02,art_mbp,set to missing,33
+345,BUF,art_mbp,set to missing,34
+345,S06,art_mbp,set to missing,11
+345,S11,art_mbp,set to missing,50
+345,S10,art_mbp,excluded from intraoperative metrics,82
+348,S01,art_mbp,set to missing,642
+348,S02,art_mbp,set to missing,161
+348,BUF,art_mbp,set to missing,74
+348,S06,art_mbp,set to missing,2
+348,S11,art_mbp,set to missing,36
+348,S07,hr,set to missing,3
+351,S01,art_mbp,set to missing,343
+351,S07,hr,set to missing,2
+351,S09,art_mbp,left missing (no interpolation),6508
+362,S01,art_mbp,set to missing,319
+362,S02,art_mbp,set to missing,103
+362,BUF,art_mbp,set to missing,79
+362,S05,art_mbp,set to missing,33
+362,S06,art_mbp,set to missing,4
+375,S01,art_mbp,set to missing,895
+375,S02,art_mbp,set to missing,108
+375,BUF,art_mbp,set to missing,86
+375,S06,art_mbp,set to missing,15
+375,S11,art_mbp,set to missing,4
+375,S04,hr,set to missing,181
+375,S07,hr,set to missing,3
+375,S08,art_mbp,left missing (no interpolation),224
+375,S09,art_mbp,left missing (no interpolation),67
+375,S10,art_mbp,excluded from intraoperative metrics,61
+381,S01,art_mbp,set to missing,206
+381,S09,art_mbp,left missing (no interpolation),1935
+406,S01,art_mbp,set to missing,499
+406,S02,art_mbp,set to missing,113
+406,BUF,art_mbp,set to missing,48
+406,S05,art_mbp,set to missing,503
+406,S06,art_mbp,set to missing,3
+406,S10,art_mbp,excluded from intraoperative metrics,229
+424,S01,art_mbp,set to missing,220
+424,S09,art_mbp,left missing (no interpolation),2390
+424,S10,art_mbp,excluded from intraoperative metrics,88
+425,S01,art_mbp,set to missing,136
+425,BUF,art_mbp,set to missing,6
+425,S06,art_mbp,set to missing,2
+425,S09,art_mbp,left missing (no interpolation),155
+449,S01,art_mbp,set to missing,406
+449,BUF,art_mbp,set to missing,8
+449,S06,art_mbp,set to missing,3
+449,S11,art_mbp,set to missing,4
+462,S01,art_mbp,set to missing,538
+462,S02,art_mbp,set to missing,201
+462,BUF,art_mbp,set to missing,32
+462,S05,art_mbp,set to missing,37
+462,S06,art_mbp,set to missing,5
+462,S11,art_mbp,set to missing,6
+462,S08,art_mbp,left missing (no interpolation),177
+472,S01,art_mbp,set to missing,1433
+472,S02,art_mbp,set to missing,25
+472,BUF,art_mbp,set to missing,36
+472,S06,art_mbp,set to missing,7
+472,S11,art_mbp,set to missing,2
+472,S10,art_mbp,excluded from intraoperative metrics,11
+484,S01,art_mbp,set to missing,215
+484,S02,art_mbp,set to missing,23
+484,BUF,art_mbp,set to missing,26
+484,S06,art_mbp,set to missing,3
+484,S11,art_mbp,set to missing,18
+484,S07,hr,set to missing,1
+499,S01,art_mbp,set to missing,231
+499,S02,art_mbp,set to missing,130
+499,BUF,art_mbp,set to missing,45
+499,S06,art_mbp,set to missing,4
+499,S11,art_mbp,set to missing,1
+499,S10,art_mbp,excluded from intraoperative metrics,30
+521,S01,art_mbp,set to missing,84
+521,S02,art_mbp,set to missing,25
+521,BUF,art_mbp,set to missing,29
+521,S06,art_mbp,set to missing,6
+521,S07,hr,set to missing,1
+521,S09,art_mbp,left missing (no interpolation),30
+526,S01,art_mbp,set to missing,271
+526,S02,art_mbp,set to missing,359
+526,BUF,art_mbp,set to missing,46
+526,S06,art_mbp,set to missing,8
+526,S11,art_mbp,set to missing,35
+535,S01,art_mbp,set to missing,43
+535,S02,art_mbp,set to missing,1
+535,BUF,art_mbp,set to missing,4
+535,S06,art_mbp,set to missing,1
+535,S11,art_mbp,set to missing,2
+538,S01,art_mbp,set to missing,123
+538,S09,art_mbp,left missing (no interpolation),2053
+538,S10,art_mbp,excluded from intraoperative metrics,123
+541,S01,art_mbp,set to missing,677
+541,S02,art_mbp,set to missing,78
+541,BUF,art_mbp,set to missing,63
+541,S06,art_mbp,set to missing,3
+541,S11,art_mbp,set to missing,19
+541,S07,hr,set to missing,7
+565,S01,art_mbp,set to missing,117
+565,S09,art_mbp,left missing (no interpolation),1483
+565,S10,art_mbp,excluded from intraoperative metrics,117
+566,S01,art_mbp,set to missing,985
+566,S02,art_mbp,set to missing,41
+566,BUF,art_mbp,set to missing,42
+566,S06,art_mbp,set to missing,5
+566,S11,art_mbp,set to missing,1
+566,S07,hr,set to missing,4
+566,S10,art_mbp,excluded from intraoperative metrics,185
+576,S01,art_mbp,set to missing,55
+576,S02,art_mbp,set to missing,5
+576,BUF,art_mbp,set to missing,12
+576,S06,art_mbp,set to missing,5
+576,S11,art_mbp,set to missing,12
+576,S09,art_mbp,left missing (no interpolation),190
+577,S01,art_mbp,set to missing,143
+577,S02,art_mbp,set to missing,38
+577,BUF,art_mbp,set to missing,24
+577,S06,art_mbp,set to missing,6
+577,S11,art_mbp,set to missing,47
+577,S08,art_mbp,left missing (no interpolation),33
+577,S09,art_mbp,left missing (no interpolation),54
+582,S01,art_mbp,set to missing,382
+582,S02,art_mbp,set to missing,18
+582,BUF,art_mbp,set to missing,20
+582,S06,art_mbp,set to missing,4
+582,S11,art_mbp,set to missing,14
+582,S09,art_mbp,left missing (no interpolation),267
+593,S01,art_mbp,set to missing,774
+593,S02,art_mbp,set to missing,16
+593,BUF,art_mbp,set to missing,28
+593,S06,art_mbp,set to missing,4
+593,S11,art_mbp,set to missing,1
+593,S07,hr,set to missing,2
+593,S08,art_mbp,left missing (no interpolation),182
+593,S09,art_mbp,left missing (no interpolation),31
+593,S10,art_mbp,excluded from intraoperative metrics,112
+634,S01,art_mbp,set to missing,40
+634,S02,art_mbp,set to missing,366
+634,BUF,art_mbp,set to missing,20
+634,S05,art_mbp,set to missing,58
+634,S06,art_mbp,set to missing,5
+634,S11,art_mbp,set to missing,10
+634,S07,hr,set to missing,1
+634,S10,art_mbp,excluded from intraoperative metrics,19
+649,S02,art_mbp,set to missing,6
+649,BUF,art_mbp,set to missing,8
+649,S06,art_mbp,set to missing,2
+649,S11,art_mbp,set to missing,1
+649,S09,art_mbp,left missing (no interpolation),1099
+649,S10,art_mbp,excluded from intraoperative metrics,92
+693,S01,art_mbp,set to missing,194
+693,S09,art_mbp,left missing (no interpolation),1529
+693,S10,art_mbp,excluded from intraoperative metrics,194
+706,S01,art_mbp,set to missing,111
+706,BUF,art_mbp,set to missing,21
+706,S06,art_mbp,set to missing,7
+706,S11,art_mbp,set to missing,3
+726,S01,art_mbp,set to missing,343
+726,S02,art_mbp,set to missing,44
+726,BUF,art_mbp,set to missing,29
+726,S06,art_mbp,set to missing,8
+726,S11,art_mbp,set to missing,4
+726,S04,hr,set to missing,30
+726,S07,hr,set to missing,13
+726,S08,art_mbp,left missing (no interpolation),329
+726,S09,art_mbp,left missing (no interpolation),167
+726,S10,art_mbp,excluded from intraoperative metrics,2
+733,S01,art_mbp,set to missing,335
+733,S02,art_mbp,set to missing,4
+733,BUF,art_mbp,set to missing,26
+733,S06,art_mbp,set to missing,12
+733,S11,art_mbp,set to missing,14
+733,S08,art_mbp,left missing (no interpolation),52
+735,S01,art_mbp,set to missing,203
+735,S08,art_mbp,left missing (no interpolation),3043
+735,S10,art_mbp,excluded from intraoperative metrics,103
+737,S01,art_mbp,set to missing,168
+737,S02,art_mbp,set to missing,1
+737,BUF,art_mbp,set to missing,6
+737,S06,art_mbp,set to missing,7
+737,S07,hr,set to missing,4
+737,S10,art_mbp,excluded from intraoperative metrics,168
+742,S01,art_mbp,set to missing,767
+742,S02,art_mbp,set to missing,187
+742,BUF,art_mbp,set to missing,60
+742,S06,art_mbp,set to missing,11
+742,S11,art_mbp,set to missing,95
+742,S08,art_mbp,left missing (no interpolation),92
+742,S09,art_mbp,left missing (no interpolation),56
+742,S10,art_mbp,excluded from intraoperative metrics,121
+763,S01,art_mbp,set to missing,371
+763,S02,art_mbp,set to missing,82
+763,BUF,art_mbp,set to missing,30
+763,S06,art_mbp,set to missing,7
+763,S11,art_mbp,set to missing,48
+763,S10,art_mbp,excluded from intraoperative metrics,241
+771,S01,art_mbp,set to missing,272
+771,S02,art_mbp,set to missing,29
+771,BUF,art_mbp,set to missing,40
+771,S06,art_mbp,set to missing,8
+771,S11,art_mbp,set to missing,17
+775,S01,art_mbp,set to missing,911
+775,S02,art_mbp,set to missing,870
+775,BUF,art_mbp,set to missing,152
+775,S06,art_mbp,set to missing,14
+775,S11,art_mbp,set to missing,4
+775,S04,hr,set to missing,240
+775,S09,art_mbp,left missing (no interpolation),134
+790,S01,art_mbp,set to missing,312
+790,S02,art_mbp,set to missing,53
+790,BUF,art_mbp,set to missing,36
+790,S11,art_mbp,set to missing,2
+790,S07,hr,set to missing,2
+790,S09,art_mbp,left missing (no interpolation),46
+790,S10,art_mbp,excluded from intraoperative metrics,38
+797,S01,art_mbp,set to missing,234
+797,S02,art_mbp,set to missing,52
+797,BUF,art_mbp,set to missing,33
+797,S06,art_mbp,set to missing,4
+797,S10,art_mbp,excluded from intraoperative metrics,7
+808,S01,art_mbp,set to missing,657
+808,S02,art_mbp,set to missing,20
+808,BUF,art_mbp,set to missing,14
+808,S05,art_mbp,set to missing,33
+808,S11,art_mbp,set to missing,3
+808,S10,art_mbp,excluded from intraoperative metrics,489
+812,S01,art_mbp,set to missing,1185
+812,BUF,art_mbp,set to missing,8
+812,S06,art_mbp,set to missing,3
+812,S11,art_mbp,set to missing,17
+812,S07,hr,set to missing,12
+812,S10,art_mbp,excluded from intraoperative metrics,252
+835,S01,art_mbp,set to missing,237
+835,S02,art_mbp,set to missing,55
+835,BUF,art_mbp,set to missing,27
+835,S06,art_mbp,set to missing,11
+835,S07,hr,set to missing,4
+852,S01,art_mbp,set to missing,521
+852,S02,art_mbp,set to missing,17
+852,BUF,art_mbp,set to missing,16
+852,S06,art_mbp,set to missing,5
+852,S11,art_mbp,set to missing,11
+852,S10,art_mbp,excluded from intraoperative metrics,159
+879,S01,art_mbp,set to missing,125
+879,S02,art_mbp,set to missing,16
+879,BUF,art_mbp,set to missing,9
+879,S06,art_mbp,set to missing,1
+879,S11,art_mbp,set to missing,4
+879,S07,hr,set to missing,2
+897,S01,art_mbp,set to missing,129
+897,S09,art_mbp,left missing (no interpolation),2898
+897,S10,art_mbp,excluded from intraoperative metrics,129
+933,S01,art_mbp,set to missing,487
+933,S02,art_mbp,set to missing,15
+933,BUF,art_mbp,set to missing,27
+933,S06,art_mbp,set to missing,1
+933,S09,art_mbp,left missing (no interpolation),117
+933,S10,art_mbp,excluded from intraoperative metrics,74
+945,S01,art_mbp,set to missing,353
+945,S02,art_mbp,set to missing,10
+945,BUF,art_mbp,set to missing,19
+945,S05,art_mbp,set to missing,112
+945,S07,hr,set to missing,3
+945,S09,art_mbp,left missing (no interpolation),268
+949,S01,art_mbp,set to missing,398
+949,S02,art_mbp,set to missing,35
+949,BUF,art_mbp,set to missing,22
+949,S06,art_mbp,set to missing,11
+949,S11,art_mbp,set to missing,16
+949,S07,hr,set to missing,7
+949,S09,art_mbp,left missing (no interpolation),495
+963,S01,art_mbp,set to missing,315
+963,S02,art_mbp,set to missing,16
+963,BUF,art_mbp,set to missing,26
+963,S06,art_mbp,set to missing,9
+963,S11,art_mbp,set to missing,23
+963,S04,hr,set to missing,196
+963,S07,hr,set to missing,2
+963,S08,art_mbp,left missing (no interpolation),48
+973,S01,art_mbp,set to missing,76
+973,S02,art_mbp,set to missing,7
+973,BUF,art_mbp,set to missing,10
+973,S06,art_mbp,set to missing,1
+973,S11,art_mbp,set to missing,1
+979,S01,art_mbp,set to missing,231
+979,S02,art_mbp,set to missing,57
+979,BUF,art_mbp,set to missing,30
+979,S06,art_mbp,set to missing,1
+979,S11,art_mbp,set to missing,44
+990,S01,art_mbp,set to missing,146
+990,S02,art_mbp,set to missing,3
+990,BUF,art_mbp,set to missing,10
+990,S06,art_mbp,set to missing,1
+990,S07,hr,set to missing,6
+997,S01,art_mbp,set to missing,449
+997,S08,art_mbp,left missing (no interpolation),1811
+997,S09,art_mbp,left missing (no interpolation),120
+997,S10,art_mbp,excluded from intraoperative metrics,10
+1033,S01,art_mbp,set to missing,475
+1033,S02,art_mbp,set to missing,42
+1033,BUF,art_mbp,set to missing,32
+1033,S06,art_mbp,set to missing,8
+1033,S11,art_mbp,set to missing,6
+1038,S01,art_mbp,set to missing,375
+1038,S02,art_mbp,set to missing,23
+1038,BUF,art_mbp,set to missing,21
+1038,S06,art_mbp,set to missing,2
+1038,S11,art_mbp,set to missing,2
+1038,S10,art_mbp,excluded from intraoperative metrics,84
+1041,S01,art_mbp,set to missing,406
+1041,S02,art_mbp,set to missing,2
+1041,BUF,art_mbp,set to missing,18
+1041,S06,art_mbp,set to missing,5
+1046,S01,art_mbp,set to missing,132
+1046,S02,art_mbp,set to missing,83
+1046,BUF,art_mbp,set to missing,61
+1046,S06,art_mbp,set to missing,16
+1046,S11,art_mbp,set to missing,4
+1078,S01,art_mbp,set to missing,1
+1078,S02,art_mbp,set to missing,229
+1078,BUF,art_mbp,set to missing,29
+1078,S06,art_mbp,set to missing,2
+1078,S11,art_mbp,set to missing,20
+1078,S04,hr,set to missing,11
+1078,S07,hr,set to missing,1
+1143,S01,art_mbp,set to missing,617
+1143,S02,art_mbp,set to missing,1
+1143,BUF,art_mbp,set to missing,6
+1143,S05,art_mbp,set to missing,109
+1143,S06,art_mbp,set to missing,12
+1143,S11,art_mbp,set to missing,16
+1143,S04,hr,set to missing,34
+1143,S07,hr,set to missing,22
+1143,S08,art_mbp,left missing (no interpolation),84
+1167,S01,art_mbp,set to missing,151
+1167,S09,art_mbp,left missing (no interpolation),4093
+1199,S01,art_mbp,set to missing,431
+1199,S02,art_mbp,set to missing,30
+1199,BUF,art_mbp,set to missing,35
+1199,S05,art_mbp,set to missing,132
+1199,S06,art_mbp,set to missing,5
+1199,S11,art_mbp,set to missing,1
+1199,S09,art_mbp,left missing (no interpolation),75
+1199,S10,art_mbp,excluded from intraoperative metrics,161
+1216,S01,art_mbp,set to missing,283
+1216,S02,art_mbp,set to missing,158
+1216,BUF,art_mbp,set to missing,88
+1216,S06,art_mbp,set to missing,9
+1216,S11,art_mbp,set to missing,5
+1233,S01,art_mbp,set to missing,457
+1233,S02,art_mbp,set to missing,14
+1233,BUF,art_mbp,set to missing,17
+1233,S06,art_mbp,set to missing,2
+1233,S11,art_mbp,set to missing,4
+1233,S10,art_mbp,excluded from intraoperative metrics,272
+1237,S01,art_mbp,set to missing,342
+1237,S02,art_mbp,set to missing,18
+1237,BUF,art_mbp,set to missing,14
+1237,S11,art_mbp,set to missing,7
+1237,S07,hr,set to missing,1
+1267,S01,art_mbp,set to missing,283
+1267,S02,art_mbp,set to missing,50
+1267,BUF,art_mbp,set to missing,14
+1267,S06,art_mbp,set to missing,7
+1267,S11,art_mbp,set to missing,1
+1267,S09,art_mbp,left missing (no interpolation),493
+1307,S01,art_mbp,set to missing,51
+1307,S02,art_mbp,set to missing,5
+1307,BUF,art_mbp,set to missing,16
+1307,S06,art_mbp,set to missing,3
+1307,S11,art_mbp,set to missing,21
+1307,S04,hr,set to missing,118
+1307,S09,art_mbp,left missing (no interpolation),576
+1313,S01,art_mbp,set to missing,207
+1313,S02,art_mbp,set to missing,6
+1313,BUF,art_mbp,set to missing,20
+1313,S06,art_mbp,set to missing,4
+1313,S11,art_mbp,set to missing,128
+1313,S07,hr,set to missing,2
+1313,S10,art_mbp,excluded from intraoperative metrics,244
+1342,S01,art_mbp,set to missing,149
+1342,S02,art_mbp,set to missing,27
+1342,BUF,art_mbp,set to missing,21
+1342,S06,art_mbp,set to missing,1
+1342,S10,art_mbp,excluded from intraoperative metrics,1859
+1358,S01,art_mbp,set to missing,297
+1358,S02,art_mbp,set to missing,10
+1358,BUF,art_mbp,set to missing,19
+1358,S05,art_mbp,set to missing,38
+1358,S06,art_mbp,set to missing,2
+1358,S07,hr,set to missing,2
+1358,S08,art_mbp,left missing (no interpolation),32
+1358,S09,art_mbp,left missing (no interpolation),99
+1365,S01,art_mbp,set to missing,216
+1365,S02,art_mbp,set to missing,120
+1365,BUF,art_mbp,set to missing,2
+1365,S11,art_mbp,set to missing,7
+1365,S07,hr,set to missing,1
+1374,S01,art_mbp,set to missing,514
+1374,S02,art_mbp,set to missing,39
+1374,BUF,art_mbp,set to missing,36
+1374,S06,art_mbp,set to missing,5
+1374,S11,art_mbp,set to missing,2
+1383,S01,art_mbp,set to missing,433
+1383,S02,art_mbp,set to missing,46
+1383,BUF,art_mbp,set to missing,51
+1383,S06,art_mbp,set to missing,3
+1383,S11,art_mbp,set to missing,33
+1383,S07,hr,set to missing,2
+1383,S10,art_mbp,excluded from intraoperative metrics,234
+1386,S01,art_mbp,set to missing,664
+1386,S02,art_mbp,set to missing,25
+1386,BUF,art_mbp,set to missing,28
+1386,S06,art_mbp,set to missing,5
+1386,S11,art_mbp,set to missing,2
+1386,S10,art_mbp,excluded from intraoperative metrics,221
+1392,S01,art_mbp,set to missing,297
+1392,S02,art_mbp,set to missing,49
+1392,BUF,art_mbp,set to missing,38
+1392,S06,art_mbp,set to missing,10
+1392,S11,art_mbp,set to missing,1
+1392,S04,hr,set to missing,239
+1392,S07,hr,set to missing,19
+1392,S09,art_mbp,left missing (no interpolation),198
+1397,S01,art_mbp,set to missing,146
+1397,S02,art_mbp,set to missing,395
+1397,BUF,art_mbp,set to missing,63
+1397,S05,art_mbp,set to missing,34
+1397,S06,art_mbp,set to missing,4
+1397,S08,art_mbp,left missing (no interpolation),211
+1397,S10,art_mbp,excluded from intraoperative metrics,27
+1399,S01,art_mbp,set to missing,604
+1399,S02,art_mbp,set to missing,52
+1399,BUF,art_mbp,set to missing,27
+1399,S06,art_mbp,set to missing,3
+1399,S11,art_mbp,set to missing,5
+1399,S07,hr,set to missing,1
+1399,S08,art_mbp,left missing (no interpolation),35
+1399,S10,art_mbp,excluded from intraoperative metrics,67
+1416,S01,art_mbp,set to missing,49
+1416,S02,art_mbp,set to missing,32
+1416,BUF,art_mbp,set to missing,26
+1416,S06,art_mbp,set to missing,6
+1416,S11,art_mbp,set to missing,13
+1416,S09,art_mbp,left missing (no interpolation),456
+1416,S10,art_mbp,excluded from intraoperative metrics,53
+1439,S01,art_mbp,set to missing,406
+1439,S02,art_mbp,set to missing,20
+1439,BUF,art_mbp,set to missing,17
+1439,S06,art_mbp,set to missing,1
+1439,S11,art_mbp,set to missing,15
+1439,S08,art_mbp,left missing (no interpolation),129
+1439,S10,art_mbp,excluded from intraoperative metrics,209
+1456,S01,art_mbp,set to missing,159
+1456,S02,art_mbp,set to missing,5
+1456,BUF,art_mbp,set to missing,18
+1456,S06,art_mbp,set to missing,6
+1456,S11,art_mbp,set to missing,11
+1456,S04,hr,set to missing,532
+1456,S07,hr,set to missing,3
+1456,S09,art_mbp,left missing (no interpolation),65
+1456,S10,art_mbp,excluded from intraoperative metrics,31
+1459,S01,art_mbp,set to missing,225
+1459,S09,art_mbp,left missing (no interpolation),2246
+1459,S10,art_mbp,excluded from intraoperative metrics,10
+1487,S01,art_mbp,set to missing,28
+1487,S02,art_mbp,set to missing,2
+1487,BUF,art_mbp,set to missing,8
+1487,S06,art_mbp,set to missing,6
+1487,S11,art_mbp,set to missing,1
+1487,S04,hr,set to missing,1420
+1487,S07,hr,set to missing,30
+1497,S01,art_mbp,set to missing,344
+1497,S02,art_mbp,set to missing,58
+1497,BUF,art_mbp,set to missing,46
+1497,S05,art_mbp,set to missing,1041
+1497,S06,art_mbp,set to missing,8
+1497,S11,art_mbp,set to missing,3
+1497,S04,hr,set to missing,720
+1497,S07,hr,set to missing,37
+1497,S09,art_mbp,left missing (no interpolation),66
+1497,S10,art_mbp,excluded from intraoperative metrics,8
+1511,S01,art_mbp,set to missing,890
+1511,S02,art_mbp,set to missing,27
+1511,BUF,art_mbp,set to missing,35
+1511,S05,art_mbp,set to missing,30
+1511,S06,art_mbp,set to missing,20
+1511,S11,art_mbp,set to missing,2
+1511,S10,art_mbp,excluded from intraoperative metrics,5
+1541,S01,art_mbp,set to missing,187
+1541,S02,art_mbp,set to missing,20
+1541,BUF,art_mbp,set to missing,14
+1541,S06,art_mbp,set to missing,2
+1541,S11,art_mbp,set to missing,1
+1541,S08,art_mbp,left missing (no interpolation),113
+1541,S09,art_mbp,left missing (no interpolation),577
+1545,S01,art_mbp,set to missing,510
+1545,S02,art_mbp,set to missing,5
+1545,BUF,art_mbp,set to missing,15
+1545,S05,art_mbp,set to missing,99
+1545,S06,art_mbp,set to missing,9
+1552,S01,art_mbp,set to missing,317
+1552,BUF,art_mbp,set to missing,6
+1552,S11,art_mbp,set to missing,2
+1552,S07,hr,set to missing,1
+1575,S01,art_mbp,set to missing,282
+1575,S02,art_mbp,set to missing,53
+1575,BUF,art_mbp,set to missing,22
+1575,S05,art_mbp,set to missing,32
+1575,S06,art_mbp,set to missing,6
+1575,S11,art_mbp,set to missing,2
+1575,S07,hr,set to missing,3
+1575,S08,art_mbp,left missing (no interpolation),154
+1575,S10,art_mbp,excluded from intraoperative metrics,1
+1594,S01,art_mbp,set to missing,186
+1594,S02,art_mbp,set to missing,2
+1594,BUF,art_mbp,set to missing,8
+1594,S06,art_mbp,set to missing,3
+1594,S11,art_mbp,set to missing,7
+1600,S01,art_mbp,set to missing,359
+1600,S02,art_mbp,set to missing,2
+1600,BUF,art_mbp,set to missing,18
+1600,S11,art_mbp,set to missing,1
+1600,S07,hr,set to missing,3
+1600,S10,art_mbp,excluded from intraoperative metrics,70
+1605,S01,art_mbp,set to missing,188
+1605,S02,art_mbp,set to missing,141
+1605,BUF,art_mbp,set to missing,43
+1605,S06,art_mbp,set to missing,3
+1605,S11,art_mbp,set to missing,2
+1616,S01,art_mbp,set to missing,431
+1616,S02,art_mbp,set to missing,29
+1616,BUF,art_mbp,set to missing,34
+1616,S06,art_mbp,set to missing,5
+1616,S11,art_mbp,set to missing,40
+1640,S01,art_mbp,set to missing,535
+1640,S02,art_mbp,set to missing,72
+1640,BUF,art_mbp,set to missing,39
+1640,S05,art_mbp,set to missing,190
+1640,S06,art_mbp,set to missing,16
+1640,S11,art_mbp,set to missing,6
+1647,S01,art_mbp,set to missing,609
+1647,S02,art_mbp,set to missing,40
+1647,BUF,art_mbp,set to missing,21
+1647,S06,art_mbp,set to missing,1
+1647,S11,art_mbp,set to missing,41
+1647,S04,hr,set to missing,169
+1647,S07,hr,set to missing,8
+1647,S08,art_mbp,left missing (no interpolation),230
+1647,S09,art_mbp,left missing (no interpolation),105
+1647,S10,art_mbp,excluded from intraoperative metrics,148
+1672,S01,art_mbp,set to missing,259
+1672,S02,art_mbp,set to missing,51
+1672,BUF,art_mbp,set to missing,40
+1729,S01,art_mbp,set to missing,764
+1729,S02,art_mbp,set to missing,3
+1729,BUF,art_mbp,set to missing,29
+1729,S05,art_mbp,set to missing,158
+1729,S06,art_mbp,set to missing,9
+1729,S11,art_mbp,set to missing,79
+1729,S07,hr,set to missing,12
+1729,S10,art_mbp,excluded from intraoperative metrics,212
+1732,S01,art_mbp,set to missing,811
+1732,S02,art_mbp,set to missing,49
+1732,BUF,art_mbp,set to missing,28
+1732,S05,art_mbp,set to missing,179
+1732,S06,art_mbp,set to missing,6
+1732,S11,art_mbp,set to missing,31
+1765,S01,art_mbp,set to missing,562
+1765,S02,art_mbp,set to missing,67
+1765,BUF,art_mbp,set to missing,26
+1765,S06,art_mbp,set to missing,7
+1765,S11,art_mbp,set to missing,1
+1765,S07,hr,set to missing,1
+1765,S09,art_mbp,left missing (no interpolation),53
+1765,S10,art_mbp,excluded from intraoperative metrics,48
+1783,S01,art_mbp,set to missing,108
+1783,S02,art_mbp,set to missing,132
+1783,BUF,art_mbp,set to missing,83
+1783,S06,art_mbp,set to missing,2
+1783,S11,art_mbp,set to missing,26
+1783,S07,hr,set to missing,1
+1783,S10,art_mbp,excluded from intraoperative metrics,157
+1785,S01,art_mbp,set to missing,101
+1785,S02,art_mbp,set to missing,231
+1785,BUF,art_mbp,set to missing,102
+1785,S06,art_mbp,set to missing,2
+1785,S11,art_mbp,set to missing,93
+1785,S09,art_mbp,left missing (no interpolation),519
+1796,S01,art_mbp,set to missing,478
+1796,S02,art_mbp,set to missing,95
+1796,BUF,art_mbp,set to missing,54
+1796,S06,art_mbp,set to missing,8
+1796,S11,art_mbp,set to missing,55
+1796,S07,hr,set to missing,15
+1806,S01,art_mbp,set to missing,165
+1806,BUF,art_mbp,set to missing,10
+1806,S06,art_mbp,set to missing,1
+1806,S11,art_mbp,set to missing,1
+1806,S07,hr,set to missing,3
+1806,S10,art_mbp,excluded from intraoperative metrics,35
+1821,S01,art_mbp,set to missing,198
+1821,S02,art_mbp,set to missing,29
+1821,BUF,art_mbp,set to missing,26
+1821,S06,art_mbp,set to missing,9
+1821,S11,art_mbp,set to missing,67
+1844,S01,art_mbp,set to missing,280
+1844,S02,art_mbp,set to missing,4
+1844,BUF,art_mbp,set to missing,12
+1844,S06,art_mbp,set to missing,4
+1844,S11,art_mbp,set to missing,1
+1849,S01,art_mbp,set to missing,104
+1849,S02,art_mbp,set to missing,11
+1849,BUF,art_mbp,set to missing,18
+1849,S06,art_mbp,set to missing,2
+1849,S11,art_mbp,set to missing,1
+1849,S04,hr,set to missing,129
+1849,S07,hr,set to missing,1
+1849,S09,art_mbp,left missing (no interpolation),61
+1852,S01,art_mbp,set to missing,176
+1852,S02,art_mbp,set to missing,7
+1852,BUF,art_mbp,set to missing,18
+1852,S06,art_mbp,set to missing,5
+1852,S11,art_mbp,set to missing,29
+1855,S01,art_mbp,set to missing,819
+1855,S02,art_mbp,set to missing,43
+1855,BUF,art_mbp,set to missing,34
+1855,S06,art_mbp,set to missing,7
+1855,S11,art_mbp,set to missing,39
+1855,S10,art_mbp,excluded from intraoperative metrics,168
+1862,S01,art_mbp,set to missing,122
+1862,BUF,art_mbp,set to missing,2
+1862,S06,art_mbp,set to missing,6
+1862,S11,art_mbp,set to missing,43
+1866,S01,art_mbp,set to missing,1016
+1866,BUF,art_mbp,set to missing,2
+1866,S11,art_mbp,set to missing,1
+1866,S08,art_mbp,left missing (no interpolation),207
+1874,S01,art_mbp,set to missing,264
+1874,S02,art_mbp,set to missing,22
+1874,BUF,art_mbp,set to missing,10
+1874,S11,art_mbp,set to missing,13
+1874,S10,art_mbp,excluded from intraoperative metrics,53
+1876,S01,art_mbp,set to missing,333
+1876,S02,art_mbp,set to missing,18
+1876,BUF,art_mbp,set to missing,10
+1876,S06,art_mbp,set to missing,2
+1876,S10,art_mbp,excluded from intraoperative metrics,85
+1938,S01,art_mbp,set to missing,105
+1938,S02,art_mbp,set to missing,34
+1938,BUF,art_mbp,set to missing,52
+1938,S06,art_mbp,set to missing,15
+1938,S11,art_mbp,set to missing,2
+1938,S07,hr,set to missing,1
+1938,S08,art_mbp,left missing (no interpolation),37
+1938,S09,art_mbp,left missing (no interpolation),145
+1968,S01,art_mbp,set to missing,139
+1968,S09,art_mbp,left missing (no interpolation),1879
+1968,S10,art_mbp,excluded from intraoperative metrics,139
+1986,S02,art_mbp,set to missing,11
+1986,BUF,art_mbp,set to missing,12
+1986,S06,art_mbp,set to missing,1
+1986,S11,art_mbp,set to missing,2
+1986,S09,art_mbp,left missing (no interpolation),246
+1993,S01,art_mbp,set to missing,348
+1993,S02,art_mbp,set to missing,93
+1993,BUF,art_mbp,set to missing,32
+1993,S06,art_mbp,set to missing,1
+1993,S11,art_mbp,set to missing,34
+1993,S07,hr,set to missing,1
+1993,S09,art_mbp,left missing (no interpolation),60
+1993,S10,art_mbp,excluded from intraoperative metrics,7
+2016,S01,art_mbp,set to missing,21
+2016,S02,art_mbp,set to missing,180
+2016,BUF,art_mbp,set to missing,110
+2016,S05,art_mbp,set to missing,311
+2016,S06,art_mbp,set to missing,36
+2016,S11,art_mbp,set to missing,375
+2016,S09,art_mbp,left missing (no interpolation),1436
+2055,S01,art_mbp,set to missing,841
+2055,S02,art_mbp,set to missing,34
+2055,BUF,art_mbp,set to missing,18
+2055,S06,art_mbp,set to missing,3
+2055,S11,art_mbp,set to missing,36
+2055,S09,art_mbp,left missing (no interpolation),163
+2055,S10,art_mbp,excluded from intraoperative metrics,113
+2072,S01,art_mbp,set to missing,234
+2072,S02,art_mbp,set to missing,15
+2072,BUF,art_mbp,set to missing,20
+2072,S06,art_mbp,set to missing,1
+2072,S11,art_mbp,set to missing,6
+2111,S01,art_mbp,set to missing,161
+2111,S02,art_mbp,set to missing,1
+2111,BUF,art_mbp,set to missing,12
+2111,S06,art_mbp,set to missing,7
+2111,S07,hr,set to missing,1
+2112,S01,art_mbp,set to missing,155
+2112,S02,art_mbp,set to missing,19
+2112,BUF,art_mbp,set to missing,14
+2112,S11,art_mbp,set to missing,27
+2164,S01,art_mbp,set to missing,123
+2164,S04,hr,set to missing,1
+2164,S07,hr,set to missing,4
+2164,S09,art_mbp,left missing (no interpolation),2305
+2164,S10,art_mbp,excluded from intraoperative metrics,123
+2175,S01,art_mbp,set to missing,426
+2175,S02,art_mbp,set to missing,54
+2175,BUF,art_mbp,set to missing,44
+2175,S06,art_mbp,set to missing,9
+2175,S07,hr,set to missing,2
+2175,S08,art_mbp,left missing (no interpolation),114
+2181,S01,art_mbp,set to missing,204
+2181,S07,hr,set to missing,4
+2181,S09,art_mbp,left missing (no interpolation),4243
+2181,S10,art_mbp,excluded from intraoperative metrics,204
+2183,S01,art_mbp,set to missing,313
+2183,S02,art_mbp,set to missing,22
+2183,BUF,art_mbp,set to missing,21
+2183,S06,art_mbp,set to missing,9
+2183,S11,art_mbp,set to missing,25
+2212,S01,art_mbp,set to missing,151
+2212,S09,art_mbp,left missing (no interpolation),3563
+2212,S10,art_mbp,excluded from intraoperative metrics,53
+2218,S01,art_mbp,set to missing,309
+2218,S02,art_mbp,set to missing,10
+2218,BUF,art_mbp,set to missing,11
+2218,S06,art_mbp,set to missing,1
+2218,S11,art_mbp,set to missing,4
+2218,S07,hr,set to missing,2
+2221,S01,art_mbp,set to missing,297
+2221,S02,art_mbp,set to missing,32
+2221,BUF,art_mbp,set to missing,31
+2221,S06,art_mbp,set to missing,7
+2221,S11,art_mbp,set to missing,12
+2221,S07,hr,set to missing,2
+2221,S10,art_mbp,excluded from intraoperative metrics,223
+2265,S01,art_mbp,set to missing,219
+2265,BUF,art_mbp,set to missing,19
+2265,S06,art_mbp,set to missing,8
+2275,S01,art_mbp,set to missing,167
+2275,S02,art_mbp,set to missing,57
+2275,BUF,art_mbp,set to missing,35
+2275,S06,art_mbp,set to missing,5
+2275,S11,art_mbp,set to missing,36
+2275,S10,art_mbp,excluded from intraoperative metrics,66
+2284,S01,art_mbp,set to missing,340
+2284,S02,art_mbp,set to missing,778
+2284,BUF,art_mbp,set to missing,27
+2284,S06,art_mbp,set to missing,4
+2284,S11,art_mbp,set to missing,6
+2284,S04,hr,set to missing,537
+2284,S07,hr,set to missing,7
+2284,S08,art_mbp,left missing (no interpolation),274
+2284,S10,art_mbp,excluded from intraoperative metrics,308
+2313,S01,art_mbp,set to missing,722
+2313,BUF,art_mbp,set to missing,20
+2313,S06,art_mbp,set to missing,2
+2313,S11,art_mbp,set to missing,1
+2313,S07,hr,set to missing,5
+2313,S10,art_mbp,excluded from intraoperative metrics,203
+2315,S01,art_mbp,set to missing,281
+2315,S02,art_mbp,set to missing,2
+2315,BUF,art_mbp,set to missing,7
+2315,S06,art_mbp,set to missing,5
+2315,S07,hr,set to missing,5
+2315,S10,art_mbp,excluded from intraoperative metrics,75
+2323,S01,art_mbp,set to missing,460
+2323,S02,art_mbp,set to missing,41
+2323,BUF,art_mbp,set to missing,43
+2323,S06,art_mbp,set to missing,3
+2345,S01,art_mbp,set to missing,309
+2345,S02,art_mbp,set to missing,25
+2345,BUF,art_mbp,set to missing,55
+2345,S05,art_mbp,set to missing,38
+2345,S06,art_mbp,set to missing,1
+2345,S11,art_mbp,set to missing,73
+2345,S08,art_mbp,left missing (no interpolation),127
+2359,S01,art_mbp,set to missing,357
+2359,S02,art_mbp,set to missing,26
+2359,BUF,art_mbp,set to missing,25
+2359,S06,art_mbp,set to missing,3
+2359,S11,art_mbp,set to missing,3
+2359,S07,hr,set to missing,1
+2373,S01,art_mbp,set to missing,265
+2373,BUF,art_mbp,set to missing,3
+2373,S06,art_mbp,set to missing,9
+2373,S11,art_mbp,set to missing,5
+2373,S04,hr,set to missing,22
+2373,S07,hr,set to missing,1
+2375,S01,art_mbp,set to missing,336
+2375,S02,art_mbp,set to missing,223
+2375,BUF,art_mbp,set to missing,34
+2375,S06,art_mbp,set to missing,8
+2375,S11,art_mbp,set to missing,9
+2375,S10,art_mbp,excluded from intraoperative metrics,103
+2377,S01,art_mbp,set to missing,363
+2377,S02,art_mbp,set to missing,33
+2377,BUF,art_mbp,set to missing,29
+2377,S11,art_mbp,set to missing,1
+2377,S04,hr,set to missing,149
+2377,S07,hr,set to missing,1
+2377,S09,art_mbp,left missing (no interpolation),276
+2417,S01,art_mbp,set to missing,153
+2417,S02,art_mbp,set to missing,21
+2417,BUF,art_mbp,set to missing,29
+2417,S06,art_mbp,set to missing,11
+2417,S11,art_mbp,set to missing,9
+2417,S07,hr,set to missing,2
+2424,S01,art_mbp,set to missing,138
+2424,S02,art_mbp,set to missing,48
+2424,BUF,art_mbp,set to missing,35
+2424,S06,art_mbp,set to missing,12
+2424,S11,art_mbp,set to missing,40
+2424,S07,hr,set to missing,1
+2424,S10,art_mbp,excluded from intraoperative metrics,38
+2433,S01,art_mbp,set to missing,357
+2433,S02,art_mbp,set to missing,218
+2433,BUF,art_mbp,set to missing,81
+2433,S06,art_mbp,set to missing,13
+2433,S11,art_mbp,set to missing,26
+2433,S07,hr,set to missing,3
+2433,S09,art_mbp,left missing (no interpolation),66
+2433,S10,art_mbp,excluded from intraoperative metrics,130
+2453,S01,art_mbp,set to missing,73
+2453,S02,art_mbp,set to missing,192
+2453,BUF,art_mbp,set to missing,102
+2453,S05,art_mbp,set to missing,28
+2453,S06,art_mbp,set to missing,11
+2453,S11,art_mbp,set to missing,85
+2453,S09,art_mbp,left missing (no interpolation),834
+2458,S01,art_mbp,set to missing,282
+2458,S02,art_mbp,set to missing,41
+2458,BUF,art_mbp,set to missing,65
+2458,S05,art_mbp,set to missing,42
+2458,S06,art_mbp,set to missing,22
+2458,S11,art_mbp,set to missing,88
+2458,S09,art_mbp,left missing (no interpolation),122
+2470,S01,art_mbp,set to missing,187
+2470,S02,art_mbp,set to missing,157
+2470,BUF,art_mbp,set to missing,52
+2470,S06,art_mbp,set to missing,5
+2470,S11,art_mbp,set to missing,3
+2470,S07,hr,set to missing,2
+2481,S01,art_mbp,set to missing,333
+2481,S02,art_mbp,set to missing,16
+2481,BUF,art_mbp,set to missing,18
+2481,S11,art_mbp,set to missing,6
+2481,S07,hr,set to missing,5
+2481,S08,art_mbp,left missing (no interpolation),246
+2481,S10,art_mbp,excluded from intraoperative metrics,72
+2507,S01,art_mbp,set to missing,588
+2507,BUF,art_mbp,set to missing,3
+2507,S06,art_mbp,set to missing,3
+2507,S09,art_mbp,left missing (no interpolation),141
+2507,S10,art_mbp,excluded from intraoperative metrics,38
+2521,S01,art_mbp,set to missing,719
+2521,S02,art_mbp,set to missing,32
+2521,BUF,art_mbp,set to missing,41
+2521,S05,art_mbp,set to missing,39
+2521,S06,art_mbp,set to missing,3
+2521,S11,art_mbp,set to missing,4
+2521,S07,hr,set to missing,8
+2521,S08,art_mbp,left missing (no interpolation),244
+2521,S09,art_mbp,left missing (no interpolation),88
+2521,S10,art_mbp,excluded from intraoperative metrics,27
+2537,S01,art_mbp,set to missing,92
+2537,S02,art_mbp,set to missing,72
+2537,BUF,art_mbp,set to missing,58
+2537,S06,art_mbp,set to missing,2
+2537,S11,art_mbp,set to missing,4
+2537,S08,art_mbp,left missing (no interpolation),67
+2537,S09,art_mbp,left missing (no interpolation),95
+2602,S01,art_mbp,set to missing,432
+2602,S02,art_mbp,set to missing,20
+2602,BUF,art_mbp,set to missing,21
+2602,S06,art_mbp,set to missing,1
+2602,S10,art_mbp,excluded from intraoperative metrics,124
+2619,S01,art_mbp,set to missing,555
+2619,S02,art_mbp,set to missing,12
+2619,BUF,art_mbp,set to missing,27
+2619,S06,art_mbp,set to missing,9
+2619,S11,art_mbp,set to missing,3
+2619,S10,art_mbp,excluded from intraoperative metrics,40
+2654,S01,art_mbp,set to missing,408
+2654,S02,art_mbp,set to missing,25
+2654,BUF,art_mbp,set to missing,30
+2654,S05,art_mbp,set to missing,62
+2654,S06,art_mbp,set to missing,17
+2654,S11,art_mbp,set to missing,9
+2654,S07,hr,set to missing,5
+2654,S09,art_mbp,left missing (no interpolation),92
+2655,S01,art_mbp,set to missing,481
+2655,S02,art_mbp,set to missing,13
+2655,BUF,art_mbp,set to missing,15
+2655,S06,art_mbp,set to missing,1
+2655,S11,art_mbp,set to missing,11
+2655,S09,art_mbp,left missing (no interpolation),44
+2662,S01,art_mbp,set to missing,202
+2662,S02,art_mbp,set to missing,107
+2662,BUF,art_mbp,set to missing,58
+2662,S06,art_mbp,set to missing,10
+2662,S11,art_mbp,set to missing,9
+2662,S07,hr,set to missing,1
+2688,S01,art_mbp,set to missing,218
+2688,S02,art_mbp,set to missing,73
+2688,BUF,art_mbp,set to missing,36
+2688,S05,art_mbp,set to missing,157
+2688,S06,art_mbp,set to missing,7
+2688,S11,art_mbp,set to missing,26
+2688,S10,art_mbp,excluded from intraoperative metrics,26
+2711,S01,art_mbp,set to missing,824
+2711,S02,art_mbp,set to missing,18
+2711,BUF,art_mbp,set to missing,39
+2711,S06,art_mbp,set to missing,9
+2711,S11,art_mbp,set to missing,8
+2711,S08,art_mbp,left missing (no interpolation),80
+2711,S10,art_mbp,excluded from intraoperative metrics,55
+2738,S01,art_mbp,set to missing,151
+2738,S02,art_mbp,set to missing,80
+2738,BUF,art_mbp,set to missing,62
+2738,S06,art_mbp,set to missing,54
+2738,S04,hr,set to missing,14
+2738,S07,hr,set to missing,1
+2738,S08,art_mbp,left missing (no interpolation),404
+2738,S09,art_mbp,left missing (no interpolation),2051
+2741,S01,art_mbp,set to missing,251
+2741,S02,art_mbp,set to missing,79
+2741,BUF,art_mbp,set to missing,28
+2741,S05,art_mbp,set to missing,35
+2741,S06,art_mbp,set to missing,6
+2741,S11,art_mbp,set to missing,23
+2741,S04,hr,set to missing,106
+2741,S07,hr,set to missing,1
+2741,S09,art_mbp,left missing (no interpolation),164
+2744,S01,art_mbp,set to missing,689
+2744,S02,art_mbp,set to missing,38
+2744,BUF,art_mbp,set to missing,37
+2744,S06,art_mbp,set to missing,9
+2744,S11,art_mbp,set to missing,6
+2744,S07,hr,set to missing,3
+2744,S08,art_mbp,left missing (no interpolation),118
+2744,S10,art_mbp,excluded from intraoperative metrics,276
+2774,S01,art_mbp,set to missing,257
+2774,BUF,art_mbp,set to missing,8
+2774,S06,art_mbp,set to missing,1
+2774,S07,hr,set to missing,1
+2774,S08,art_mbp,left missing (no interpolation),165
+2785,S01,art_mbp,set to missing,380
+2785,S02,art_mbp,set to missing,106
+2785,BUF,art_mbp,set to missing,48
+2785,S06,art_mbp,set to missing,4
+2785,S04,hr,set to missing,164
+2785,S07,hr,set to missing,2
+2785,S08,art_mbp,left missing (no interpolation),147
+2800,S01,art_mbp,set to missing,486
+2800,S02,art_mbp,set to missing,24
+2800,BUF,art_mbp,set to missing,29
+2800,S06,art_mbp,set to missing,6
+2800,S11,art_mbp,set to missing,7
+2815,S01,art_mbp,set to missing,891
+2815,S02,art_mbp,set to missing,26
+2815,BUF,art_mbp,set to missing,23
+2815,S10,art_mbp,excluded from intraoperative metrics,363
+2860,S01,art_mbp,set to missing,580
+2860,S02,art_mbp,set to missing,55
+2860,BUF,art_mbp,set to missing,53
+2860,S06,art_mbp,set to missing,4
+2860,S11,art_mbp,set to missing,8
+2860,S08,art_mbp,left missing (no interpolation),147
+2860,S10,art_mbp,excluded from intraoperative metrics,21
+2864,S01,art_mbp,set to missing,578
+2864,S02,art_mbp,set to missing,30
+2864,BUF,art_mbp,set to missing,34
+2864,S06,art_mbp,set to missing,7
+2864,S07,hr,set to missing,18
+2864,S10,art_mbp,excluded from intraoperative metrics,56
+2873,S01,art_mbp,set to missing,280
+2873,S02,art_mbp,set to missing,33
+2873,BUF,art_mbp,set to missing,18
+2873,S06,art_mbp,set to missing,3
+2873,S09,art_mbp,left missing (no interpolation),225
+2873,S10,art_mbp,excluded from intraoperative metrics,53
+2883,S01,art_mbp,set to missing,649
+2883,S02,art_mbp,set to missing,10
+2883,BUF,art_mbp,set to missing,45
+2883,S06,art_mbp,set to missing,4
+2883,S11,art_mbp,set to missing,26
+2883,S08,art_mbp,left missing (no interpolation),64
+2910,S01,art_mbp,set to missing,330
+2910,S02,art_mbp,set to missing,16
+2910,BUF,art_mbp,set to missing,17
+2910,S08,art_mbp,left missing (no interpolation),158
+2910,S10,art_mbp,excluded from intraoperative metrics,109
+2911,S01,art_mbp,set to missing,734
+2911,S02,art_mbp,set to missing,136
+2911,BUF,art_mbp,set to missing,84
+2911,S05,art_mbp,set to missing,34
+2911,S06,art_mbp,set to missing,7
+2911,S11,art_mbp,set to missing,7
+2911,S07,hr,set to missing,17
+2915,S01,art_mbp,set to missing,301
+2915,S02,art_mbp,set to missing,19
+2915,BUF,art_mbp,set to missing,28
+2915,S05,art_mbp,set to missing,39
+2915,S06,art_mbp,set to missing,7
+2915,S09,art_mbp,left missing (no interpolation),74
+2915,S10,art_mbp,excluded from intraoperative metrics,84
+2924,S01,art_mbp,set to missing,113
+2924,S02,art_mbp,set to missing,7
+2924,BUF,art_mbp,set to missing,15
+2924,S06,art_mbp,set to missing,2
+2924,S11,art_mbp,set to missing,14
+2924,S07,hr,set to missing,6
+2993,S01,art_mbp,set to missing,638
+2993,S02,art_mbp,set to missing,33
+2993,BUF,art_mbp,set to missing,44
+2993,S05,art_mbp,set to missing,232
+2993,S06,art_mbp,set to missing,11
+2993,S11,art_mbp,set to missing,2
+2999,S01,art_mbp,set to missing,120
+2999,BUF,art_mbp,set to missing,14
+2999,S06,art_mbp,set to missing,13
+2999,S11,art_mbp,set to missing,10
+2999,S09,art_mbp,left missing (no interpolation),263
+3014,S01,art_mbp,set to missing,240
+3014,S02,art_mbp,set to missing,80
+3014,BUF,art_mbp,set to missing,81
+3014,S06,art_mbp,set to missing,4
+3014,S11,art_mbp,set to missing,130
+3014,S09,art_mbp,left missing (no interpolation),187
+3014,S10,art_mbp,excluded from intraoperative metrics,372
+3037,S01,art_mbp,set to missing,506
+3037,S02,art_mbp,set to missing,48
+3037,BUF,art_mbp,set to missing,55
+3037,S06,art_mbp,set to missing,5
+3037,S11,art_mbp,set to missing,9
+3037,S07,hr,set to missing,1
+3040,S01,art_mbp,set to missing,113
+3040,S02,art_mbp,set to missing,113
+3040,BUF,art_mbp,set to missing,68
+3040,S06,art_mbp,set to missing,10
+3040,S11,art_mbp,set to missing,51
+3040,S10,art_mbp,excluded from intraoperative metrics,40
+3076,S01,art_mbp,set to missing,705
+3076,S02,art_mbp,set to missing,37
+3076,BUF,art_mbp,set to missing,18
+3076,S06,art_mbp,set to missing,3
+3076,S11,art_mbp,set to missing,1
+3076,S09,art_mbp,left missing (no interpolation),231
+3076,S10,art_mbp,excluded from intraoperative metrics,59
+3101,S01,art_mbp,set to missing,425
+3101,S02,art_mbp,set to missing,84
+3101,BUF,art_mbp,set to missing,58
+3101,S06,art_mbp,set to missing,12
+3101,S11,art_mbp,set to missing,22
+3101,S04,hr,set to missing,134
+3101,S07,hr,set to missing,2
+3101,S09,art_mbp,left missing (no interpolation),360
+3103,S01,art_mbp,set to missing,126
+3103,S02,art_mbp,set to missing,23
+3103,BUF,art_mbp,set to missing,20
+3103,S06,art_mbp,set to missing,7
+3103,S11,art_mbp,set to missing,3
+3103,S04,hr,set to missing,25
+3103,S07,hr,set to missing,3
+3103,S10,art_mbp,excluded from intraoperative metrics,104
+3114,S01,art_mbp,set to missing,211
+3114,S02,art_mbp,set to missing,2
+3114,BUF,art_mbp,set to missing,13
+3114,S06,art_mbp,set to missing,4
+3114,S11,art_mbp,set to missing,2
+3114,S07,hr,set to missing,3
+3138,S01,art_mbp,set to missing,263
+3138,S02,art_mbp,set to missing,6
+3138,BUF,art_mbp,set to missing,16
+3138,S06,art_mbp,set to missing,1
+3138,S11,art_mbp,set to missing,3
+3138,S08,art_mbp,left missing (no interpolation),279
+3149,S01,art_mbp,set to missing,316
+3149,S02,art_mbp,set to missing,22
+3149,BUF,art_mbp,set to missing,18
+3149,S06,art_mbp,set to missing,3
+3149,S11,art_mbp,set to missing,30
+3149,S07,hr,set to missing,1
+3172,S01,art_mbp,set to missing,1027
+3172,BUF,art_mbp,set to missing,8
+3172,S06,art_mbp,set to missing,10
+3172,S11,art_mbp,set to missing,57
+3172,S10,art_mbp,excluded from intraoperative metrics,304
+3177,S01,art_mbp,set to missing,126
+3177,S02,art_mbp,set to missing,26
+3177,BUF,art_mbp,set to missing,26
+3177,S06,art_mbp,set to missing,2
+3177,S11,art_mbp,set to missing,31
+3177,S10,art_mbp,excluded from intraoperative metrics,143
+3181,S01,art_mbp,set to missing,214
+3181,S02,art_mbp,set to missing,89
+3181,BUF,art_mbp,set to missing,95
+3181,S06,art_mbp,set to missing,18
+3181,S11,art_mbp,set to missing,22
+3181,S07,hr,set to missing,1
+3184,S01,art_mbp,set to missing,599
+3184,S02,art_mbp,set to missing,11
+3184,BUF,art_mbp,set to missing,27
+3184,S06,art_mbp,set to missing,3
+3184,S11,art_mbp,set to missing,11
+3184,S07,hr,set to missing,1
+3184,S09,art_mbp,left missing (no interpolation),230
+3184,S10,art_mbp,excluded from intraoperative metrics,47
+3232,S01,art_mbp,set to missing,512
+3232,S02,art_mbp,set to missing,384
+3232,BUF,art_mbp,set to missing,12
+3232,S06,art_mbp,set to missing,3
+3232,S11,art_mbp,set to missing,8
+3240,S01,art_mbp,set to missing,566
+3240,S02,art_mbp,set to missing,32
+3240,BUF,art_mbp,set to missing,40
+3240,S06,art_mbp,set to missing,4
+3240,S11,art_mbp,set to missing,2
+3247,S01,art_mbp,set to missing,294
+3247,S02,art_mbp,set to missing,123
+3247,BUF,art_mbp,set to missing,69
+3247,S06,art_mbp,set to missing,8
+3247,S07,hr,set to missing,1
+3249,S01,art_mbp,set to missing,159
+3249,S02,art_mbp,set to missing,124
+3249,BUF,art_mbp,set to missing,10
+3249,S06,art_mbp,set to missing,4
+3249,S04,hr,set to missing,1
+3249,S07,hr,set to missing,2
+3273,S01,art_mbp,set to missing,18
+3273,S02,art_mbp,set to missing,4
+3273,BUF,art_mbp,set to missing,20
+3273,S06,art_mbp,set to missing,29
+3273,S11,art_mbp,set to missing,28
+3273,S04,hr,set to missing,363
+3273,S07,hr,set to missing,60
+3284,S01,art_mbp,set to missing,456
+3284,S02,art_mbp,set to missing,16
+3284,BUF,art_mbp,set to missing,30
+3284,S06,art_mbp,set to missing,1
+3284,S11,art_mbp,set to missing,15
+3284,S07,hr,set to missing,2
+3284,S09,art_mbp,left missing (no interpolation),121
+3284,S10,art_mbp,excluded from intraoperative metrics,209
+3303,S01,art_mbp,set to missing,350
+3303,S02,art_mbp,set to missing,44
+3303,BUF,art_mbp,set to missing,39
+3303,S06,art_mbp,set to missing,1
+3303,S11,art_mbp,set to missing,1
+3303,S04,hr,set to missing,1
+3303,S07,hr,set to missing,1
+3336,S01,art_mbp,set to missing,628
+3336,S02,art_mbp,set to missing,204
+3336,BUF,art_mbp,set to missing,31
+3336,S06,art_mbp,set to missing,5
+3336,S11,art_mbp,set to missing,2
+3336,S08,art_mbp,left missing (no interpolation),117
+3336,S09,art_mbp,left missing (no interpolation),184
+3340,S01,art_mbp,set to missing,467
+3340,S02,art_mbp,set to missing,22
+3340,BUF,art_mbp,set to missing,34
+3340,S06,art_mbp,set to missing,3
+3340,S11,art_mbp,set to missing,4
+3340,S07,hr,set to missing,2
+3340,S08,art_mbp,left missing (no interpolation),108
+3340,S10,art_mbp,excluded from intraoperative metrics,144
+3342,S01,art_mbp,set to missing,344
+3342,S02,art_mbp,set to missing,23
+3342,BUF,art_mbp,set to missing,25
+3342,S06,art_mbp,set to missing,4
+3342,S11,art_mbp,set to missing,24
+3345,S01,art_mbp,set to missing,745
+3345,S02,art_mbp,set to missing,61
+3345,BUF,art_mbp,set to missing,45
+3345,S06,art_mbp,set to missing,1
+3345,S11,art_mbp,set to missing,32
+3345,S07,hr,set to missing,1
+3345,S10,art_mbp,excluded from intraoperative metrics,275
+3367,S01,art_mbp,set to missing,143
+3367,S02,art_mbp,set to missing,20
+3367,BUF,art_mbp,set to missing,15
+3367,S06,art_mbp,set to missing,1
+3367,S11,art_mbp,set to missing,4
+3367,S04,hr,set to missing,66
+3367,S07,hr,set to missing,1
+3367,S08,art_mbp,left missing (no interpolation),134
+3377,S01,art_mbp,set to missing,436
+3377,BUF,art_mbp,set to missing,6
+3377,S11,art_mbp,set to missing,6
+3377,S10,art_mbp,excluded from intraoperative metrics,90
+3403,S01,art_mbp,set to missing,877
+3403,S02,art_mbp,set to missing,12
+3403,BUF,art_mbp,set to missing,14
+3403,S06,art_mbp,set to missing,3
+3403,S07,hr,set to missing,2
+3407,S01,art_mbp,set to missing,450
+3407,S02,art_mbp,set to missing,6
+3407,BUF,art_mbp,set to missing,12
+3407,S06,art_mbp,set to missing,3
+3407,S07,hr,set to missing,1
+3422,S01,art_mbp,set to missing,595
+3422,S02,art_mbp,set to missing,45
+3422,BUF,art_mbp,set to missing,37
+3422,S06,art_mbp,set to missing,6
+3422,S11,art_mbp,set to missing,3
+3422,S08,art_mbp,left missing (no interpolation),299
+3422,S09,art_mbp,left missing (no interpolation),194
+3431,S01,art_mbp,set to missing,294
+3431,S02,art_mbp,set to missing,5
+3431,BUF,art_mbp,set to missing,17
+3431,S06,art_mbp,set to missing,3
+3435,S01,art_mbp,set to missing,254
+3435,S02,art_mbp,set to missing,43
+3435,BUF,art_mbp,set to missing,34
+3435,S06,art_mbp,set to missing,7
+3435,S04,hr,set to missing,17
+3435,S07,hr,set to missing,5
+3457,S01,art_mbp,set to missing,516
+3457,S02,art_mbp,set to missing,69
+3457,BUF,art_mbp,set to missing,35
+3457,S05,art_mbp,set to missing,65
+3457,S06,art_mbp,set to missing,2
+3457,S11,art_mbp,set to missing,11
+3457,S07,hr,set to missing,1
+3457,S10,art_mbp,excluded from intraoperative metrics,35
+3458,S01,art_mbp,set to missing,342
+3458,S02,art_mbp,set to missing,3
+3458,BUF,art_mbp,set to missing,23
+3458,S06,art_mbp,set to missing,1
+3458,S11,art_mbp,set to missing,19
+3458,S07,hr,set to missing,2
+3478,S01,art_mbp,set to missing,280
+3478,S02,art_mbp,set to missing,3
+3478,BUF,art_mbp,set to missing,17
+3478,S05,art_mbp,set to missing,205
+3478,S06,art_mbp,set to missing,14
+3478,S11,art_mbp,set to missing,8
+3498,S01,art_mbp,set to missing,34
+3498,S02,art_mbp,set to missing,64
+3498,BUF,art_mbp,set to missing,28
+3498,S05,art_mbp,set to missing,39
+3498,S11,art_mbp,set to missing,1
+3498,S04,hr,set to missing,296
+3498,S07,hr,set to missing,29
+3498,S10,art_mbp,excluded from intraoperative metrics,13
+3501,S01,art_mbp,set to missing,267
+3501,S02,art_mbp,set to missing,24
+3501,BUF,art_mbp,set to missing,29
+3501,S06,art_mbp,set to missing,13
+3501,S11,art_mbp,set to missing,7
+3501,S07,hr,set to missing,1
+3521,S01,art_mbp,set to missing,267
+3521,S02,art_mbp,set to missing,16
+3521,BUF,art_mbp,set to missing,25
+3521,S06,art_mbp,set to missing,6
+3521,S07,hr,set to missing,3
+3521,S10,art_mbp,excluded from intraoperative metrics,50
+3535,S01,art_mbp,set to missing,282
+3535,S02,art_mbp,set to missing,31
+3535,BUF,art_mbp,set to missing,37
+3535,S05,art_mbp,set to missing,61
+3535,S06,art_mbp,set to missing,3
+3535,S11,art_mbp,set to missing,65
+3535,S09,art_mbp,left missing (no interpolation),31
+3535,S10,art_mbp,excluded from intraoperative metrics,124
+3563,S01,art_mbp,set to missing,481
+3563,S02,art_mbp,set to missing,2
+3563,BUF,art_mbp,set to missing,9
+3563,S06,art_mbp,set to missing,2
+3563,S11,art_mbp,set to missing,10
+3567,S01,art_mbp,set to missing,218
+3567,S02,art_mbp,set to missing,1
+3567,BUF,art_mbp,set to missing,9
+3567,S11,art_mbp,set to missing,1
+3573,S01,art_mbp,set to missing,389
+3573,S02,art_mbp,set to missing,169
+3573,BUF,art_mbp,set to missing,36
+3573,S05,art_mbp,set to missing,39
+3573,S06,art_mbp,set to missing,8
+3573,S11,art_mbp,set to missing,56
+3573,S07,hr,set to missing,3
+3573,S10,art_mbp,excluded from intraoperative metrics,14
+3608,S01,art_mbp,set to missing,480
+3608,S02,art_mbp,set to missing,20
+3608,BUF,art_mbp,set to missing,34
+3608,S06,art_mbp,set to missing,6
+3608,S11,art_mbp,set to missing,6
+3608,S07,hr,set to missing,11
+3628,S01,art_mbp,set to missing,199
+3628,S02,art_mbp,set to missing,16
+3628,BUF,art_mbp,set to missing,18
+3628,S06,art_mbp,set to missing,2
+3628,S11,art_mbp,set to missing,16
+3678,S01,art_mbp,set to missing,277
+3678,S02,art_mbp,set to missing,73
+3678,BUF,art_mbp,set to missing,18
+3678,S06,art_mbp,set to missing,3
+3678,S11,art_mbp,set to missing,7
+3692,S01,art_mbp,set to missing,220
+3692,S02,art_mbp,set to missing,59
+3692,BUF,art_mbp,set to missing,25
+3692,S06,art_mbp,set to missing,1
+3692,S11,art_mbp,set to missing,1
+3692,S08,art_mbp,left missing (no interpolation),190
+3748,S01,art_mbp,set to missing,417
+3748,S02,art_mbp,set to missing,63
+3748,BUF,art_mbp,set to missing,26
+3748,S06,art_mbp,set to missing,13
+3748,S11,art_mbp,set to missing,4
+3748,S04,hr,set to missing,1263
+3748,S07,hr,set to missing,20
+3748,S08,art_mbp,left missing (no interpolation),186
+3748,S10,art_mbp,excluded from intraoperative metrics,5
+3768,S01,art_mbp,set to missing,73
+3768,S02,art_mbp,set to missing,99
+3768,BUF,art_mbp,set to missing,40
+3768,S06,art_mbp,set to missing,8
+3768,S11,art_mbp,set to missing,42
+3805,S01,art_mbp,set to missing,276
+3805,S02,art_mbp,set to missing,104
+3805,BUF,art_mbp,set to missing,47
+3805,S05,art_mbp,set to missing,45
+3805,S11,art_mbp,set to missing,45
+3805,S07,hr,set to missing,22
+3863,S01,art_mbp,set to missing,515
+3863,BUF,art_mbp,set to missing,2
+3863,S06,art_mbp,set to missing,5
+3863,S11,art_mbp,set to missing,4
+3863,S07,hr,set to missing,1
+3863,S10,art_mbp,excluded from intraoperative metrics,63
+3864,S01,art_mbp,set to missing,502
+3864,S02,art_mbp,set to missing,7
+3864,BUF,art_mbp,set to missing,25
+3864,S06,art_mbp,set to missing,5
+3864,S11,art_mbp,set to missing,19
+3864,S10,art_mbp,excluded from intraoperative metrics,103
+3879,S01,art_mbp,set to missing,191
+3879,S02,art_mbp,set to missing,72
+3879,BUF,art_mbp,set to missing,38
+3879,S06,art_mbp,set to missing,7
+3879,S11,art_mbp,set to missing,41
+3879,S09,art_mbp,left missing (no interpolation),321
+3918,S01,art_mbp,set to missing,391
+3918,S02,art_mbp,set to missing,44
+3918,BUF,art_mbp,set to missing,32
+3918,S06,art_mbp,set to missing,2
+3918,S11,art_mbp,set to missing,4
+3918,S04,hr,set to missing,5
+3918,S07,hr,set to missing,5
+3928,S01,art_mbp,set to missing,160
+3928,S02,art_mbp,set to missing,14
+3928,BUF,art_mbp,set to missing,18
+3928,S06,art_mbp,set to missing,1
+3928,S11,art_mbp,set to missing,8
+3930,S01,art_mbp,set to missing,177
+3930,S02,art_mbp,set to missing,52
+3930,BUF,art_mbp,set to missing,64
+3930,S06,art_mbp,set to missing,60
+3930,S11,art_mbp,set to missing,1
+3930,S07,hr,set to missing,2
+3930,S09,art_mbp,left missing (no interpolation),621
+3935,S01,art_mbp,set to missing,695
+3935,BUF,art_mbp,set to missing,6
+3935,S11,art_mbp,set to missing,11
+3935,S04,hr,set to missing,10
+3935,S07,hr,set to missing,7
+3935,S09,art_mbp,left missing (no interpolation),33
+3935,S10,art_mbp,excluded from intraoperative metrics,165
+3975,S01,art_mbp,set to missing,492
+3975,S02,art_mbp,set to missing,14
+3975,BUF,art_mbp,set to missing,22
+3975,S06,art_mbp,set to missing,2
+3975,S11,art_mbp,set to missing,2
+3975,S07,hr,set to missing,2
+3978,S01,art_mbp,set to missing,306
+3978,S02,art_mbp,set to missing,1
+3978,BUF,art_mbp,set to missing,14
+3978,S06,art_mbp,set to missing,1
+3978,S11,art_mbp,set to missing,4
+3992,S01,art_mbp,set to missing,134
+3992,S07,hr,set to missing,5
+3992,S09,art_mbp,left missing (no interpolation),4037
+3992,S10,art_mbp,excluded from intraoperative metrics,132
+3994,S01,art_mbp,set to missing,518
+3994,S02,art_mbp,set to missing,64
+3994,BUF,art_mbp,set to missing,34
+3994,S06,art_mbp,set to missing,6
+3994,S11,art_mbp,set to missing,84
+3994,S09,art_mbp,left missing (no interpolation),341
+4005,S01,art_mbp,set to missing,741
+4005,S02,art_mbp,set to missing,90
+4005,BUF,art_mbp,set to missing,69
+4005,S06,art_mbp,set to missing,3
+4005,S11,art_mbp,set to missing,44
+4005,S08,art_mbp,left missing (no interpolation),281
+4005,S10,art_mbp,excluded from intraoperative metrics,29
+4020,S01,art_mbp,set to missing,204
+4020,S02,art_mbp,set to missing,17
+4020,BUF,art_mbp,set to missing,14
+4020,S06,art_mbp,set to missing,4
+4020,S11,art_mbp,set to missing,1
+4020,S08,art_mbp,left missing (no interpolation),92
+4033,S01,art_mbp,set to missing,371
+4033,S02,art_mbp,set to missing,23
+4033,BUF,art_mbp,set to missing,30
+4033,S05,art_mbp,set to missing,717
+4033,S06,art_mbp,set to missing,12
+4033,S11,art_mbp,set to missing,28
+4046,S01,art_mbp,set to missing,200
+4046,S02,art_mbp,set to missing,54
+4046,BUF,art_mbp,set to missing,42
+4046,S06,art_mbp,set to missing,6
+4046,S11,art_mbp,set to missing,65
+4046,S08,art_mbp,left missing (no interpolation),199
+4046,S09,art_mbp,left missing (no interpolation),185
+4048,S01,art_mbp,set to missing,190
+4048,BUF,art_mbp,set to missing,4
+4048,S11,art_mbp,set to missing,5
+4048,S08,art_mbp,left missing (no interpolation),181
+4048,S10,art_mbp,excluded from intraoperative metrics,3
+4074,S01,art_mbp,set to missing,638
+4074,S02,art_mbp,set to missing,61
+4074,BUF,art_mbp,set to missing,45
+4074,S05,art_mbp,set to missing,31
+4074,S06,art_mbp,set to missing,3
+4074,S11,art_mbp,set to missing,15
+4074,S10,art_mbp,excluded from intraoperative metrics,187
+4076,S01,art_mbp,set to missing,833
+4076,S02,art_mbp,set to missing,43
+4076,BUF,art_mbp,set to missing,33
+4076,S06,art_mbp,set to missing,10
+4076,S11,art_mbp,set to missing,24
+4076,S09,art_mbp,left missing (no interpolation),70
+4076,S10,art_mbp,excluded from intraoperative metrics,16
+4091,S01,art_mbp,set to missing,104
+4091,S02,art_mbp,set to missing,62
+4091,BUF,art_mbp,set to missing,47
+4091,S06,art_mbp,set to missing,13
+4091,S11,art_mbp,set to missing,54
+4091,S07,hr,set to missing,2
+4091,S09,art_mbp,left missing (no interpolation),82
+4091,S10,art_mbp,excluded from intraoperative metrics,38
+4098,S01,art_mbp,set to missing,376
+4098,S02,art_mbp,set to missing,34
+4098,BUF,art_mbp,set to missing,38
+4098,S06,art_mbp,set to missing,3
+4100,S01,art_mbp,set to missing,416
+4100,S02,art_mbp,set to missing,26
+4100,BUF,art_mbp,set to missing,19
+4100,S09,art_mbp,left missing (no interpolation),59
+4100,S10,art_mbp,excluded from intraoperative metrics,206
+4146,S01,art_mbp,set to missing,375
+4146,S02,art_mbp,set to missing,35
+4146,BUF,art_mbp,set to missing,49
+4146,S05,art_mbp,set to missing,178
+4146,S06,art_mbp,set to missing,4
+4146,S11,art_mbp,set to missing,14
+4146,S07,hr,set to missing,85
+4146,S08,art_mbp,left missing (no interpolation),168
+4146,S10,art_mbp,excluded from intraoperative metrics,215
+4155,S01,art_mbp,set to missing,53
+4155,S02,art_mbp,set to missing,2
+4155,BUF,art_mbp,set to missing,7
+4155,S06,art_mbp,set to missing,4
+4155,S11,art_mbp,set to missing,48
+4155,S07,hr,set to missing,2
+4155,S09,art_mbp,left missing (no interpolation),81
+4155,S10,art_mbp,excluded from intraoperative metrics,46
+4202,S01,art_mbp,set to missing,309
+4202,S02,art_mbp,set to missing,12
+4202,BUF,art_mbp,set to missing,33
+4202,S06,art_mbp,set to missing,2
+4202,S11,art_mbp,set to missing,1
+4202,S07,hr,set to missing,2
+4202,S09,art_mbp,left missing (no interpolation),226
+4202,S10,art_mbp,excluded from intraoperative metrics,38
+4232,S01,art_mbp,set to missing,174
+4232,S02,art_mbp,set to missing,4
+4232,BUF,art_mbp,set to missing,18
+4232,S06,art_mbp,set to missing,6
+4232,S07,hr,set to missing,1
+4237,S01,art_mbp,set to missing,508
+4237,S02,art_mbp,set to missing,35
+4237,BUF,art_mbp,set to missing,39
+4237,S06,art_mbp,set to missing,1
+4237,S11,art_mbp,set to missing,35
+4237,S07,hr,set to missing,2
+4237,S10,art_mbp,excluded from intraoperative metrics,459
+4242,S01,art_mbp,set to missing,620
+4242,S02,art_mbp,set to missing,35
+4242,BUF,art_mbp,set to missing,31
+4242,S06,art_mbp,set to missing,6
+4242,S10,art_mbp,excluded from intraoperative metrics,86
+4313,S01,art_mbp,set to missing,342
+4313,S02,art_mbp,set to missing,4
+4313,BUF,art_mbp,set to missing,11
+4325,S01,art_mbp,set to missing,195
+4325,S02,art_mbp,set to missing,66
+4325,BUF,art_mbp,set to missing,43
+4325,S06,art_mbp,set to missing,2
+4325,S11,art_mbp,set to missing,3
+4332,S01,art_mbp,set to missing,230
+4332,S02,art_mbp,set to missing,17
+4332,BUF,art_mbp,set to missing,19
+4332,S06,art_mbp,set to missing,1
+4332,S11,art_mbp,set to missing,7
+4333,S01,art_mbp,set to missing,237
+4333,S02,art_mbp,set to missing,73
+4333,BUF,art_mbp,set to missing,38
+4333,S06,art_mbp,set to missing,3
+4333,S07,hr,set to missing,1
+4333,S10,art_mbp,excluded from intraoperative metrics,3
+4380,S01,art_mbp,set to missing,989
+4380,BUF,art_mbp,set to missing,6
+4380,S06,art_mbp,set to missing,6
+4380,S08,art_mbp,left missing (no interpolation),88
+4380,S09,art_mbp,left missing (no interpolation),141
+4380,S10,art_mbp,excluded from intraoperative metrics,24
+4432,S01,art_mbp,set to missing,305
+4432,S02,art_mbp,set to missing,45
+4432,BUF,art_mbp,set to missing,35
+4432,S06,art_mbp,set to missing,6
+4432,S11,art_mbp,set to missing,24
+4432,S04,hr,set to missing,8
+4437,S01,art_mbp,set to missing,385
+4437,S02,art_mbp,set to missing,38
+4437,BUF,art_mbp,set to missing,21
+4437,S09,art_mbp,left missing (no interpolation),165
+4437,S10,art_mbp,excluded from intraoperative metrics,94
+4451,S01,art_mbp,set to missing,305
+4451,S02,art_mbp,set to missing,38
+4451,BUF,art_mbp,set to missing,13
+4451,S11,art_mbp,set to missing,6
+4451,S04,hr,set to missing,28
+4451,S07,hr,set to missing,1
+4451,S10,art_mbp,excluded from intraoperative metrics,268
+4458,S01,art_mbp,set to missing,312
+4458,S02,art_mbp,set to missing,10
+4458,BUF,art_mbp,set to missing,12
+4458,S05,art_mbp,set to missing,163
+4458,S06,art_mbp,set to missing,1
+4458,S08,art_mbp,left missing (no interpolation),82
+4458,S10,art_mbp,excluded from intraoperative metrics,94
+4462,S01,art_mbp,set to missing,245
+4462,S02,art_mbp,set to missing,89
+4462,BUF,art_mbp,set to missing,42
+4462,S06,art_mbp,set to missing,2
+4462,S11,art_mbp,set to missing,1
+4462,S09,art_mbp,left missing (no interpolation),105
+4531,S01,art_mbp,set to missing,297
+4531,S02,art_mbp,set to missing,296
+4531,BUF,art_mbp,set to missing,68
+4531,S05,art_mbp,set to missing,47
+4531,S06,art_mbp,set to missing,3
+4531,S11,art_mbp,set to missing,8
+4531,S08,art_mbp,left missing (no interpolation),84
+4531,S10,art_mbp,excluded from intraoperative metrics,42
+4569,S01,art_mbp,set to missing,341
+4569,BUF,art_mbp,set to missing,15
+4569,S06,art_mbp,set to missing,3
+4569,S11,art_mbp,set to missing,8
+4569,S04,hr,set to missing,30
+4569,S07,hr,set to missing,1
+4569,S09,art_mbp,left missing (no interpolation),136
+4590,S01,art_mbp,set to missing,284
+4590,S02,art_mbp,set to missing,92
+4590,BUF,art_mbp,set to missing,52
+4590,S05,art_mbp,set to missing,30
+4590,S06,art_mbp,set to missing,15
+4590,S11,art_mbp,set to missing,17
+4590,S07,hr,set to missing,1
+4590,S09,art_mbp,left missing (no interpolation),197
+4590,S10,art_mbp,excluded from intraoperative metrics,19
+4600,S01,art_mbp,set to missing,117
+4600,S02,art_mbp,set to missing,40
+4600,BUF,art_mbp,set to missing,22
+4600,S06,art_mbp,set to missing,3
+4600,S10,art_mbp,excluded from intraoperative metrics,34
+4607,S01,art_mbp,set to missing,796
+4607,S02,art_mbp,set to missing,96
+4607,BUF,art_mbp,set to missing,49
+4607,S06,art_mbp,set to missing,12
+4607,S11,art_mbp,set to missing,50
+4607,S10,art_mbp,excluded from intraoperative metrics,223
+4617,S01,art_mbp,set to missing,176
+4617,S02,art_mbp,set to missing,41
+4617,BUF,art_mbp,set to missing,18
+4617,S06,art_mbp,set to missing,1
+4617,S11,art_mbp,set to missing,19
+4617,S10,art_mbp,excluded from intraoperative metrics,181
+4632,S01,art_mbp,set to missing,330
+4632,S02,art_mbp,set to missing,48
+4632,BUF,art_mbp,set to missing,66
+4632,S06,art_mbp,set to missing,3
+4632,S11,art_mbp,set to missing,51
+4632,S10,art_mbp,excluded from intraoperative metrics,73
+4658,S01,art_mbp,set to missing,17
+4658,S02,art_mbp,set to missing,58
+4658,BUF,art_mbp,set to missing,24
+4658,S06,art_mbp,set to missing,2
+4658,S11,art_mbp,set to missing,5
+4658,S08,art_mbp,left missing (no interpolation),273
+4658,S09,art_mbp,left missing (no interpolation),1128
+4682,S01,art_mbp,set to missing,121
+4682,S09,art_mbp,left missing (no interpolation),2340
+4682,S10,art_mbp,excluded from intraoperative metrics,121
+4687,S01,art_mbp,set to missing,811
+4687,S02,art_mbp,set to missing,8
+4687,BUF,art_mbp,set to missing,21
+4687,S05,art_mbp,set to missing,35
+4687,S06,art_mbp,set to missing,4
+4687,S11,art_mbp,set to missing,40
+4687,S08,art_mbp,left missing (no interpolation),112
+4687,S10,art_mbp,excluded from intraoperative metrics,52
+4711,S01,art_mbp,set to missing,301
+4711,S02,art_mbp,set to missing,20
+4711,BUF,art_mbp,set to missing,19
+4711,S06,art_mbp,set to missing,2
+4711,S07,hr,set to missing,2
+4711,S10,art_mbp,excluded from intraoperative metrics,146
+4742,S01,art_mbp,set to missing,794
+4742,S02,art_mbp,set to missing,28
+4742,BUF,art_mbp,set to missing,26
+4742,S06,art_mbp,set to missing,7
+4742,S11,art_mbp,set to missing,1
+4742,S07,hr,set to missing,4
+4755,S01,art_mbp,set to missing,688
+4755,S02,art_mbp,set to missing,32
+4755,BUF,art_mbp,set to missing,35
+4755,S06,art_mbp,set to missing,1
+4755,S11,art_mbp,set to missing,2
+4755,S10,art_mbp,excluded from intraoperative metrics,141
+4765,S01,art_mbp,set to missing,209
+4765,S02,art_mbp,set to missing,32
+4765,BUF,art_mbp,set to missing,34
+4765,S06,art_mbp,set to missing,15
+4765,S11,art_mbp,set to missing,7
+4765,S07,hr,set to missing,2
+4765,S08,art_mbp,left missing (no interpolation),242
+4765,S10,art_mbp,excluded from intraoperative metrics,25
+4768,S01,art_mbp,set to missing,565
+4768,S02,art_mbp,set to missing,91
+4768,BUF,art_mbp,set to missing,51
+4768,S06,art_mbp,set to missing,7
+4768,S11,art_mbp,set to missing,5
+4768,S04,hr,set to missing,71
+4768,S07,hr,set to missing,6
+4768,S08,art_mbp,left missing (no interpolation),89
+4769,S01,art_mbp,set to missing,975
+4769,S02,art_mbp,set to missing,203
+4769,BUF,art_mbp,set to missing,65
+4769,S06,art_mbp,set to missing,10
+4769,S11,art_mbp,set to missing,34
+4769,S09,art_mbp,left missing (no interpolation),131
+4769,S10,art_mbp,excluded from intraoperative metrics,185
+4770,S01,art_mbp,set to missing,829
+4770,S02,art_mbp,set to missing,78
+4770,BUF,art_mbp,set to missing,43
+4770,S06,art_mbp,set to missing,4
+4770,S11,art_mbp,set to missing,2
+4780,S01,art_mbp,set to missing,532
+4780,S02,art_mbp,set to missing,14
+4780,BUF,art_mbp,set to missing,23
+4780,S06,art_mbp,set to missing,3
+4780,S11,art_mbp,set to missing,18
+4780,S07,hr,set to missing,2
+4780,S09,art_mbp,left missing (no interpolation),118
+4780,S10,art_mbp,excluded from intraoperative metrics,92
+4785,S01,art_mbp,set to missing,495
+4785,S02,art_mbp,set to missing,40
+4785,BUF,art_mbp,set to missing,20
+4785,S06,art_mbp,set to missing,1
+4785,S11,art_mbp,set to missing,7
+4785,S08,art_mbp,left missing (no interpolation),81
+4785,S10,art_mbp,excluded from intraoperative metrics,106
+4801,S01,art_mbp,set to missing,59
+4801,S02,art_mbp,set to missing,415
+4801,BUF,art_mbp,set to missing,117
+4801,S05,art_mbp,set to missing,78
+4801,S06,art_mbp,set to missing,5
+4801,S11,art_mbp,set to missing,49
+4801,S09,art_mbp,left missing (no interpolation),1074
+4809,S01,art_mbp,set to missing,116
+4809,S02,art_mbp,set to missing,116
+4809,BUF,art_mbp,set to missing,34
+4809,S05,art_mbp,set to missing,30
+4809,S06,art_mbp,set to missing,18
+4809,S11,art_mbp,set to missing,12
+4809,S07,hr,set to missing,1
+4841,S01,art_mbp,set to missing,388
+4841,S02,art_mbp,set to missing,17
+4841,BUF,art_mbp,set to missing,22
+4841,S06,art_mbp,set to missing,2
+4841,S11,art_mbp,set to missing,15
+4841,S08,art_mbp,left missing (no interpolation),171
+4904,S01,art_mbp,set to missing,128
+4904,S02,art_mbp,set to missing,19
+4904,BUF,art_mbp,set to missing,6
+4904,S11,art_mbp,set to missing,1
+4904,S07,hr,set to missing,5
+4904,S09,art_mbp,left missing (no interpolation),160
+4904,S10,art_mbp,excluded from intraoperative metrics,126
+4913,S01,art_mbp,set to missing,359
+4913,S02,art_mbp,set to missing,6
+4913,BUF,art_mbp,set to missing,13
+4913,S06,art_mbp,set to missing,4
+4913,S11,art_mbp,set to missing,10
+4913,S04,hr,set to missing,67
+4913,S07,hr,set to missing,8
+4913,S09,art_mbp,left missing (no interpolation),264
+4915,S01,art_mbp,set to missing,900
+4915,S02,art_mbp,set to missing,63
+4915,BUF,art_mbp,set to missing,31
+4915,S05,art_mbp,set to missing,36
+4915,S06,art_mbp,set to missing,3
+4915,S11,art_mbp,set to missing,5
+4915,S10,art_mbp,excluded from intraoperative metrics,282
+4959,S01,art_mbp,set to missing,311
+4959,S02,art_mbp,set to missing,39
+4959,BUF,art_mbp,set to missing,46
+4959,S05,art_mbp,set to missing,65
+4959,S06,art_mbp,set to missing,64
+4959,S11,art_mbp,set to missing,15
+4959,S08,art_mbp,left missing (no interpolation),620
+4959,S09,art_mbp,left missing (no interpolation),272
+4965,S01,art_mbp,set to missing,428
+4965,S02,art_mbp,set to missing,16
+4965,BUF,art_mbp,set to missing,22
+4965,S06,art_mbp,set to missing,6
+4965,S11,art_mbp,set to missing,4
+4965,S07,hr,set to missing,1
+4971,S01,art_mbp,set to missing,89
+4971,S02,art_mbp,set to missing,29
+4971,BUF,art_mbp,set to missing,29
+4971,S06,art_mbp,set to missing,4
+4971,S11,art_mbp,set to missing,8
+4992,S01,art_mbp,set to missing,257
+4992,BUF,art_mbp,set to missing,14
+4992,S06,art_mbp,set to missing,5
+4992,S10,art_mbp,excluded from intraoperative metrics,50
+4998,S01,art_mbp,set to missing,857
+4998,S02,art_mbp,set to missing,2
+4998,BUF,art_mbp,set to missing,15
+4998,S11,art_mbp,set to missing,2
+4998,S07,hr,set to missing,2
+4998,S08,art_mbp,left missing (no interpolation),67
+4998,S10,art_mbp,excluded from intraoperative metrics,162
+5010,S01,art_mbp,set to missing,260
+5010,S02,art_mbp,set to missing,47
+5010,BUF,art_mbp,set to missing,35
+5010,S05,art_mbp,set to missing,30
+5010,S06,art_mbp,set to missing,2
+5027,S01,art_mbp,set to missing,467
+5027,S02,art_mbp,set to missing,105
+5027,BUF,art_mbp,set to missing,84
+5027,S05,art_mbp,set to missing,30
+5027,S11,art_mbp,set to missing,59
+5027,S04,hr,set to missing,58
+5027,S08,art_mbp,left missing (no interpolation),85
+5031,S01,art_mbp,set to missing,660
+5031,BUF,art_mbp,set to missing,19
+5031,S06,art_mbp,set to missing,5
+5031,S11,art_mbp,set to missing,58
+5031,S10,art_mbp,excluded from intraoperative metrics,221
+5068,S01,art_mbp,set to missing,711
+5068,S02,art_mbp,set to missing,37
+5068,BUF,art_mbp,set to missing,24
+5068,S06,art_mbp,set to missing,2
+5068,S11,art_mbp,set to missing,37
+5068,S07,hr,set to missing,1
+5110,S01,art_mbp,set to missing,97
+5110,S02,art_mbp,set to missing,54
+5110,BUF,art_mbp,set to missing,32
+5110,S06,art_mbp,set to missing,1
+5110,S11,art_mbp,set to missing,7
+5155,S01,art_mbp,set to missing,1072
+5155,S02,art_mbp,set to missing,7
+5155,BUF,art_mbp,set to missing,15
+5155,S05,art_mbp,set to missing,44
+5155,S06,art_mbp,set to missing,2
+5155,S11,art_mbp,set to missing,6
+5155,S07,hr,set to missing,1
+5155,S08,art_mbp,left missing (no interpolation),167
+5155,S10,art_mbp,excluded from intraoperative metrics,332
+5156,S01,art_mbp,set to missing,700
+5156,S02,art_mbp,set to missing,78
+5156,BUF,art_mbp,set to missing,27
+5156,S06,art_mbp,set to missing,2
+5156,S07,hr,set to missing,2
+5156,S10,art_mbp,excluded from intraoperative metrics,245
+5165,S01,art_mbp,set to missing,104
+5165,S07,hr,set to missing,1
+5165,S09,art_mbp,left missing (no interpolation),6264
+5165,S10,art_mbp,excluded from intraoperative metrics,88
+5209,S01,art_mbp,set to missing,198
+5209,S02,art_mbp,set to missing,57
+5209,BUF,art_mbp,set to missing,22
+5209,S11,art_mbp,set to missing,9
+5213,S01,art_mbp,set to missing,89
+5213,S02,art_mbp,set to missing,18
+5213,BUF,art_mbp,set to missing,28
+5213,S05,art_mbp,set to missing,30
+5213,S06,art_mbp,set to missing,2
+5213,S11,art_mbp,set to missing,1
+5213,S07,hr,set to missing,14
+5213,S10,art_mbp,excluded from intraoperative metrics,10
+5221,S01,art_mbp,set to missing,513
+5221,S02,art_mbp,set to missing,66
+5221,BUF,art_mbp,set to missing,34
+5221,S05,art_mbp,set to missing,30
+5221,S06,art_mbp,set to missing,1
+5221,S07,hr,set to missing,2
+5221,S08,art_mbp,left missing (no interpolation),167
+5221,S10,art_mbp,excluded from intraoperative metrics,137
+5224,S01,art_mbp,set to missing,230
+5224,S02,art_mbp,set to missing,2
+5224,BUF,art_mbp,set to missing,12
+5224,S05,art_mbp,set to missing,30
+5224,S06,art_mbp,set to missing,3
+5224,S11,art_mbp,set to missing,2
+5224,S07,hr,set to missing,1
+5225,S01,art_mbp,set to missing,246
+5225,S02,art_mbp,set to missing,12
+5225,BUF,art_mbp,set to missing,25
+5225,S06,art_mbp,set to missing,3
+5225,S11,art_mbp,set to missing,1
+5225,S07,hr,set to missing,17
+5225,S09,art_mbp,left missing (no interpolation),120
+5225,S10,art_mbp,excluded from intraoperative metrics,30
+5237,S01,art_mbp,set to missing,333
+5237,S02,art_mbp,set to missing,24
+5237,BUF,art_mbp,set to missing,17
+5237,S06,art_mbp,set to missing,2
+5237,S09,art_mbp,left missing (no interpolation),123
+5237,S10,art_mbp,excluded from intraoperative metrics,121
+5247,S01,art_mbp,set to missing,393
+5247,S02,art_mbp,set to missing,78
+5247,BUF,art_mbp,set to missing,32
+5247,S06,art_mbp,set to missing,7
+5247,S04,hr,set to missing,14
+5264,S01,art_mbp,set to missing,362
+5264,S02,art_mbp,set to missing,45
+5264,BUF,art_mbp,set to missing,42
+5264,S11,art_mbp,set to missing,1
+5264,S07,hr,set to missing,1
+5264,S10,art_mbp,excluded from intraoperative metrics,297
+5297,S01,art_mbp,set to missing,34
+5297,S02,art_mbp,set to missing,141
+5297,BUF,art_mbp,set to missing,71
+5297,S06,art_mbp,set to missing,4
+5297,S11,art_mbp,set to missing,8
+5297,S04,hr,set to missing,160
+5297,S07,hr,set to missing,23
+5297,S08,art_mbp,left missing (no interpolation),151
+5297,S09,art_mbp,left missing (no interpolation),405
+5322,S01,art_mbp,set to missing,175
+5322,S02,art_mbp,set to missing,22
+5322,BUF,art_mbp,set to missing,26
+5322,S06,art_mbp,set to missing,10
+5322,S11,art_mbp,set to missing,2
+5322,S07,hr,set to missing,2
+5322,S08,art_mbp,left missing (no interpolation),120
+5332,S01,art_mbp,set to missing,175
+5332,S02,art_mbp,set to missing,14
+5332,BUF,art_mbp,set to missing,20
+5332,S06,art_mbp,set to missing,6
+5332,S11,art_mbp,set to missing,8
+5332,S07,hr,set to missing,70
+5348,S01,art_mbp,set to missing,279
+5348,S02,art_mbp,set to missing,18
+5348,BUF,art_mbp,set to missing,8
+5348,S06,art_mbp,set to missing,1
+5348,S11,art_mbp,set to missing,1
+5348,S08,art_mbp,left missing (no interpolation),163
+5348,S10,art_mbp,excluded from intraoperative metrics,124
+5360,S01,art_mbp,set to missing,273
+5360,S02,art_mbp,set to missing,40
+5360,BUF,art_mbp,set to missing,42
+5360,S06,art_mbp,set to missing,7
+5360,S11,art_mbp,set to missing,1
+5383,S01,art_mbp,set to missing,104
+5383,S02,art_mbp,set to missing,8
+5383,BUF,art_mbp,set to missing,19
+5383,S06,art_mbp,set to missing,2
+5383,S11,art_mbp,set to missing,37
+5397,S01,art_mbp,set to missing,346
+5397,S02,art_mbp,set to missing,65
+5397,BUF,art_mbp,set to missing,30
+5397,S06,art_mbp,set to missing,1
+5397,S11,art_mbp,set to missing,43
+5397,S10,art_mbp,excluded from intraoperative metrics,78
+5407,S01,art_mbp,set to missing,190
+5407,S09,art_mbp,left missing (no interpolation),5941
+5407,S10,art_mbp,excluded from intraoperative metrics,41
+5419,S01,art_mbp,set to missing,151
+5419,S09,art_mbp,left missing (no interpolation),3337
+5419,S10,art_mbp,excluded from intraoperative metrics,38
+5446,S01,art_mbp,set to missing,418
+5446,S02,art_mbp,set to missing,15
+5446,BUF,art_mbp,set to missing,28
+5446,S06,art_mbp,set to missing,4
+5446,S11,art_mbp,set to missing,1
+5456,S01,art_mbp,set to missing,573
+5456,S02,art_mbp,set to missing,59
+5456,BUF,art_mbp,set to missing,63
+5456,S06,art_mbp,set to missing,6
+5456,S11,art_mbp,set to missing,56
+5501,S01,art_mbp,set to missing,518
+5501,S02,art_mbp,set to missing,4
+5501,BUF,art_mbp,set to missing,16
+5501,S11,art_mbp,set to missing,2
+5502,S01,art_mbp,set to missing,723
+5502,S02,art_mbp,set to missing,23
+5502,BUF,art_mbp,set to missing,37
+5502,S06,art_mbp,set to missing,9
+5502,S10,art_mbp,excluded from intraoperative metrics,2694
+5544,S01,art_mbp,set to missing,357
+5544,S02,art_mbp,set to missing,134
+5544,BUF,art_mbp,set to missing,100
+5544,S06,art_mbp,set to missing,2
+5544,S11,art_mbp,set to missing,31
+5546,S01,art_mbp,set to missing,374
+5546,S02,art_mbp,set to missing,19
+5546,BUF,art_mbp,set to missing,14
+5546,S11,art_mbp,set to missing,1
+5546,S07,hr,set to missing,2
+5571,S01,art_mbp,set to missing,127
+5571,S02,art_mbp,set to missing,23
+5571,BUF,art_mbp,set to missing,19
+5571,S05,art_mbp,set to missing,34
+5571,S06,art_mbp,set to missing,6
+5571,S11,art_mbp,set to missing,4
+5571,S04,hr,set to missing,51
+5571,S07,hr,set to missing,1
+5571,S10,art_mbp,excluded from intraoperative metrics,95
+5572,S01,art_mbp,set to missing,577
+5572,S02,art_mbp,set to missing,22
+5572,BUF,art_mbp,set to missing,29
+5572,S06,art_mbp,set to missing,1
+5572,S04,hr,set to missing,397
+5572,S07,hr,set to missing,14
+5578,S01,art_mbp,set to missing,784
+5578,S02,art_mbp,set to missing,4
+5578,BUF,art_mbp,set to missing,24
+5578,S06,art_mbp,set to missing,8
+5578,S11,art_mbp,set to missing,2
+5578,S09,art_mbp,left missing (no interpolation),242
+5578,S10,art_mbp,excluded from intraoperative metrics,21
+5624,S01,art_mbp,set to missing,482
+5624,S02,art_mbp,set to missing,93
+5624,BUF,art_mbp,set to missing,14
+5624,S06,art_mbp,set to missing,6
+5624,S11,art_mbp,set to missing,2
+5624,S08,art_mbp,left missing (no interpolation),194
+5624,S10,art_mbp,excluded from intraoperative metrics,100
+5637,S01,art_mbp,set to missing,196
+5637,S02,art_mbp,set to missing,78
+5637,BUF,art_mbp,set to missing,33
+5637,S06,art_mbp,set to missing,6
+5637,S07,hr,set to missing,3
+5658,S01,art_mbp,set to missing,175
+5658,BUF,art_mbp,set to missing,2
+5658,S06,art_mbp,set to missing,5
+5658,S11,art_mbp,set to missing,54
+5658,S07,hr,set to missing,1
+5658,S08,art_mbp,left missing (no interpolation),217
+5658,S10,art_mbp,excluded from intraoperative metrics,61
+5659,S01,art_mbp,set to missing,430
+5659,S02,art_mbp,set to missing,18
+5659,BUF,art_mbp,set to missing,18
+5659,S06,art_mbp,set to missing,8
+5659,S09,art_mbp,left missing (no interpolation),70
+5671,S01,art_mbp,set to missing,993
+5671,S02,art_mbp,set to missing,114
+5671,BUF,art_mbp,set to missing,73
+5671,S06,art_mbp,set to missing,9
+5671,S11,art_mbp,set to missing,3
+5684,S01,art_mbp,set to missing,823
+5684,S02,art_mbp,set to missing,5
+5684,BUF,art_mbp,set to missing,10
+5684,S06,art_mbp,set to missing,12
+5684,S08,art_mbp,left missing (no interpolation),81
+5693,S01,art_mbp,set to missing,129
+5693,S02,art_mbp,set to missing,49
+5693,BUF,art_mbp,set to missing,30
+5693,S05,art_mbp,set to missing,32
+5693,S06,art_mbp,set to missing,26
+5693,S11,art_mbp,set to missing,30
+5693,S04,hr,set to missing,83
+5693,S07,hr,set to missing,4
+5693,S09,art_mbp,left missing (no interpolation),693
+5697,S01,art_mbp,set to missing,136
+5697,S07,hr,set to missing,1
+5697,S09,art_mbp,left missing (no interpolation),3124
+5697,S10,art_mbp,excluded from intraoperative metrics,32
+5703,S01,art_mbp,set to missing,295
+5703,S02,art_mbp,set to missing,51
+5703,BUF,art_mbp,set to missing,31
+5703,S05,art_mbp,set to missing,94
+5703,S06,art_mbp,set to missing,2
+5703,S09,art_mbp,left missing (no interpolation),36
+5703,S10,art_mbp,excluded from intraoperative metrics,96
+5711,S01,art_mbp,set to missing,269
+5711,S02,art_mbp,set to missing,23
+5711,BUF,art_mbp,set to missing,31
+5711,S06,art_mbp,set to missing,15
+5711,S11,art_mbp,set to missing,165
+5711,S07,hr,set to missing,1
+5711,S09,art_mbp,left missing (no interpolation),95
+5765,S01,art_mbp,set to missing,175
+5765,BUF,art_mbp,set to missing,10
+5765,S05,art_mbp,set to missing,38
+5765,S06,art_mbp,set to missing,5
+5765,S07,hr,set to missing,2
+5765,S08,art_mbp,left missing (no interpolation),225
+5808,S01,art_mbp,set to missing,476
+5808,S02,art_mbp,set to missing,17
+5808,BUF,art_mbp,set to missing,46
+5808,S05,art_mbp,set to missing,30
+5808,S06,art_mbp,set to missing,16
+5808,S07,hr,set to missing,2
+5808,S08,art_mbp,left missing (no interpolation),207
+5808,S10,art_mbp,excluded from intraoperative metrics,17
+5811,S01,art_mbp,set to missing,390
+5811,S02,art_mbp,set to missing,25
+5811,BUF,art_mbp,set to missing,14
+5811,S06,art_mbp,set to missing,4
+5811,S07,hr,set to missing,2
+5811,S09,art_mbp,left missing (no interpolation),104
+5811,S10,art_mbp,excluded from intraoperative metrics,78
+5835,S01,art_mbp,set to missing,229
+5835,S02,art_mbp,set to missing,49
+5835,BUF,art_mbp,set to missing,23
+5835,S06,art_mbp,set to missing,9
+5835,S07,hr,set to missing,31
+5835,S08,art_mbp,left missing (no interpolation),248
+5835,S10,art_mbp,excluded from intraoperative metrics,93
+5887,S01,art_mbp,set to missing,868
+5887,S02,art_mbp,set to missing,46
+5887,BUF,art_mbp,set to missing,29
+5887,S06,art_mbp,set to missing,2
+5887,S11,art_mbp,set to missing,14
+5887,S04,hr,set to missing,1
+5887,S07,hr,set to missing,4
+5887,S09,art_mbp,left missing (no interpolation),47
+5892,S01,art_mbp,set to missing,299
+5892,S02,art_mbp,set to missing,108
+5892,BUF,art_mbp,set to missing,19
+5892,S06,art_mbp,set to missing,2
+5892,S11,art_mbp,set to missing,1
+5892,S07,hr,set to missing,1
+5937,S01,art_mbp,set to missing,450
+5937,S02,art_mbp,set to missing,19
+5937,BUF,art_mbp,set to missing,65
+5937,S06,art_mbp,set to missing,9
+5937,S11,art_mbp,set to missing,9
+5937,S04,hr,set to missing,44
+5937,S07,hr,set to missing,1
+5937,S08,art_mbp,left missing (no interpolation),84
+5961,S01,art_mbp,set to missing,665
+5961,S02,art_mbp,set to missing,15
+5961,BUF,art_mbp,set to missing,20
+5961,S06,art_mbp,set to missing,6
+5961,S04,hr,set to missing,60
+5961,S07,hr,set to missing,7
+5961,S10,art_mbp,excluded from intraoperative metrics,184
+5964,S01,art_mbp,set to missing,583
+5964,S02,art_mbp,set to missing,62
+5964,BUF,art_mbp,set to missing,49
+5964,S06,art_mbp,set to missing,8
+5964,S11,art_mbp,set to missing,16
+5964,S08,art_mbp,left missing (no interpolation),65
+5971,S01,art_mbp,set to missing,809
+5971,S02,art_mbp,set to missing,204
+5971,BUF,art_mbp,set to missing,11
+5971,S06,art_mbp,set to missing,1
+5971,S11,art_mbp,set to missing,96
+5971,S07,hr,set to missing,1
+5971,S10,art_mbp,excluded from intraoperative metrics,124
+5993,S01,art_mbp,set to missing,408
+5993,S02,art_mbp,set to missing,65
+5993,BUF,art_mbp,set to missing,40
+5993,S06,art_mbp,set to missing,4
+5993,S08,art_mbp,left missing (no interpolation),33
+6013,S01,art_mbp,set to missing,463
+6013,S02,art_mbp,set to missing,27
+6013,BUF,art_mbp,set to missing,22
+6013,S06,art_mbp,set to missing,2
+6013,S11,art_mbp,set to missing,1
+6013,S04,hr,set to missing,155
+6013,S07,hr,set to missing,12
+6013,S10,art_mbp,excluded from intraoperative metrics,22
+6032,S01,art_mbp,set to missing,216
+6032,S02,art_mbp,set to missing,139
+6032,BUF,art_mbp,set to missing,57
+6032,S06,art_mbp,set to missing,4
+6032,S11,art_mbp,set to missing,2
+6039,S01,art_mbp,set to missing,891
+6039,S02,art_mbp,set to missing,12
+6039,BUF,art_mbp,set to missing,41
+6039,S06,art_mbp,set to missing,10
+6039,S07,hr,set to missing,2
+6039,S09,art_mbp,left missing (no interpolation),99
+6060,S01,art_mbp,set to missing,204
+6060,S02,art_mbp,set to missing,13
+6060,BUF,art_mbp,set to missing,25
+6060,S06,art_mbp,set to missing,10
+6060,S11,art_mbp,set to missing,18
+6060,S07,hr,set to missing,6
+6060,S08,art_mbp,left missing (no interpolation),171
+6060,S10,art_mbp,excluded from intraoperative metrics,12
+6077,S01,art_mbp,set to missing,121
+6077,S02,art_mbp,set to missing,18
+6077,BUF,art_mbp,set to missing,26
+6077,S06,art_mbp,set to missing,3
+6077,S11,art_mbp,set to missing,45
+6077,S08,art_mbp,left missing (no interpolation),55
+6085,S01,art_mbp,set to missing,84
+6085,S02,art_mbp,set to missing,31
+6085,BUF,art_mbp,set to missing,37
+6085,S11,art_mbp,set to missing,98
+6085,S10,art_mbp,excluded from intraoperative metrics,130
+6087,S01,art_mbp,set to missing,593
+6087,S02,art_mbp,set to missing,6
+6087,BUF,art_mbp,set to missing,16
+6087,S06,art_mbp,set to missing,2
+6087,S07,hr,set to missing,2
+6087,S10,art_mbp,excluded from intraoperative metrics,290
+6093,S01,art_mbp,set to missing,60
+6093,S02,art_mbp,set to missing,40
+6093,BUF,art_mbp,set to missing,34
+6093,S06,art_mbp,set to missing,3
+6093,S11,art_mbp,set to missing,58
+6093,S07,hr,set to missing,1
+6094,S01,art_mbp,set to missing,237
+6094,S02,art_mbp,set to missing,43
+6094,BUF,art_mbp,set to missing,12
+6094,S11,art_mbp,set to missing,12
+6098,S01,art_mbp,set to missing,299
+6098,S02,art_mbp,set to missing,2
+6098,BUF,art_mbp,set to missing,16
+6098,S06,art_mbp,set to missing,2
+6143,S01,art_mbp,set to missing,340
+6143,S02,art_mbp,set to missing,26
+6143,BUF,art_mbp,set to missing,22
+6143,S05,art_mbp,set to missing,35
+6143,S06,art_mbp,set to missing,3
+6143,S11,art_mbp,set to missing,50
+6143,S07,hr,set to missing,15
+6143,S10,art_mbp,excluded from intraoperative metrics,694
+6152,S01,art_mbp,set to missing,496
+6152,S02,art_mbp,set to missing,49
+6152,BUF,art_mbp,set to missing,42
+6152,S05,art_mbp,set to missing,156
+6152,S06,art_mbp,set to missing,4
+6152,S11,art_mbp,set to missing,15
+6152,S10,art_mbp,excluded from intraoperative metrics,24
+6174,S01,art_mbp,set to missing,1065
+6174,S02,art_mbp,set to missing,144
+6174,BUF,art_mbp,set to missing,61
+6174,S06,art_mbp,set to missing,9
+6174,S11,art_mbp,set to missing,69
+6174,S08,art_mbp,left missing (no interpolation),181
+6174,S10,art_mbp,excluded from intraoperative metrics,93
+6178,S01,art_mbp,set to missing,72
+6178,S02,art_mbp,set to missing,19
+6178,BUF,art_mbp,set to missing,26
+6178,S06,art_mbp,set to missing,8
+6178,S11,art_mbp,set to missing,29
+6178,S07,hr,set to missing,5
+6178,S10,art_mbp,excluded from intraoperative metrics,14
+6248,S01,art_mbp,set to missing,296
+6248,S02,art_mbp,set to missing,96
+6248,BUF,art_mbp,set to missing,45
+6248,S06,art_mbp,set to missing,2
+6248,S11,art_mbp,set to missing,56
+6280,S06,art_mbp,set to missing,5
+6280,S11,art_mbp,set to missing,2
+6280,S09,art_mbp,left missing (no interpolation),3580
+6289,S01,art_mbp,set to missing,485
+6289,S02,art_mbp,set to missing,209
+6289,BUF,art_mbp,set to missing,15
+6289,S06,art_mbp,set to missing,2
+6289,S07,hr,set to missing,1
+6289,S10,art_mbp,excluded from intraoperative metrics,23
+6290,S01,art_mbp,set to missing,10
+6290,S02,art_mbp,set to missing,12
+6290,BUF,art_mbp,set to missing,14
+6290,S06,art_mbp,set to missing,2
+6290,S11,art_mbp,set to missing,16
+6290,S07,hr,set to missing,2
+6295,S01,art_mbp,set to missing,534
+6295,S02,art_mbp,set to missing,84
+6295,BUF,art_mbp,set to missing,56
+6295,S06,art_mbp,set to missing,5
+6295,S11,art_mbp,set to missing,2
+6295,S09,art_mbp,left missing (no interpolation),120
+6295,S10,art_mbp,excluded from intraoperative metrics,92
+6297,S01,art_mbp,set to missing,10
+6297,S02,art_mbp,set to missing,461
+6297,BUF,art_mbp,set to missing,32
+6297,S05,art_mbp,set to missing,93
+6297,S06,art_mbp,set to missing,19
+6297,S11,art_mbp,set to missing,5
+6297,S07,hr,set to missing,4
+6297,S09,art_mbp,left missing (no interpolation),414
+6298,S01,art_mbp,set to missing,87
+6298,BUF,art_mbp,set to missing,10
+6298,S06,art_mbp,set to missing,3
+6298,S11,art_mbp,set to missing,4
+6298,S04,hr,set to missing,24
+6298,S07,hr,set to missing,13
+6307,S01,art_mbp,set to missing,242
+6307,S02,art_mbp,set to missing,43
+6307,BUF,art_mbp,set to missing,33
+6307,S05,art_mbp,set to missing,32
+6307,S06,art_mbp,set to missing,6
+6307,S11,art_mbp,set to missing,1
+6307,S07,hr,set to missing,5
+6307,S08,art_mbp,left missing (no interpolation),190
+6312,S01,art_mbp,set to missing,461
+6312,S02,art_mbp,set to missing,105
+6312,BUF,art_mbp,set to missing,47
+6312,S05,art_mbp,set to missing,114
+6312,S06,art_mbp,set to missing,2
+6312,S11,art_mbp,set to missing,45
+6312,S07,hr,set to missing,2
+6331,S01,art_mbp,set to missing,401
+6331,S02,art_mbp,set to missing,17
+6331,BUF,art_mbp,set to missing,34
+6331,S05,art_mbp,set to missing,35
+6331,S06,art_mbp,set to missing,2
+6331,S11,art_mbp,set to missing,9
+6346,S01,art_mbp,set to missing,303
+6346,S02,art_mbp,set to missing,135
+6346,BUF,art_mbp,set to missing,60
+6346,S06,art_mbp,set to missing,26
+6346,S11,art_mbp,set to missing,162
+6346,S07,hr,set to missing,1
+6346,S10,art_mbp,excluded from intraoperative metrics,21
+6355,S01,art_mbp,set to missing,143
+6355,BUF,art_mbp,set to missing,4
+6355,S06,art_mbp,set to missing,6
+6355,S11,art_mbp,set to missing,31
+6355,S07,hr,set to missing,1
+6372,S01,art_mbp,set to missing,105
+6372,S02,art_mbp,set to missing,2
+6372,BUF,art_mbp,set to missing,12
+6372,S06,art_mbp,set to missing,6
+6372,S11,art_mbp,set to missing,2
+6372,S10,art_mbp,excluded from intraoperative metrics,11
+6381,S01,art_mbp,set to missing,407
+6381,S02,art_mbp,set to missing,120
+6381,BUF,art_mbp,set to missing,45
+6381,S06,art_mbp,set to missing,1
+6381,S11,art_mbp,set to missing,1
+6381,S08,art_mbp,left missing (no interpolation),143
+6386,S01,art_mbp,set to missing,699
+6386,S02,art_mbp,set to missing,44
+6386,BUF,art_mbp,set to missing,20
+6386,S06,art_mbp,set to missing,6
+6386,S08,art_mbp,left missing (no interpolation),126
+6386,S10,art_mbp,excluded from intraoperative metrics,158

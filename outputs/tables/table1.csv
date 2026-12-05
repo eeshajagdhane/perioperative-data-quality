@@ -1,0 +1,25 @@
+Characteristic,Overall,Hypotension,No hypotension,p-value,Test
+,n = 377,n = 291,n = 86,,
+"Age, years, median (IQR)",61.0 (52.0–71.0),63.0 (54.0–73.0),55.5 (43.0–61.0),<0.001,Mann–Whitney U
+"BMI, kg/m², median (IQR)",23.1 (20.6–25.2),23.2 (20.9–25.2),22.4 (20.2–25.1),0.286,Mann–Whitney U
+"Anesthesia duration, min, median (IQR)",223.0 (160.0–300.0),239.0 (181.5–320.0),177.5 (138.5–229.2),<0.001,Mann–Whitney U
+"Early intraoperative MAP, mmHg, median (IQR)",82.0 (69.0–96.0),77.5 (65.5–92.0),93.0 (83.0–104.6),<0.001,Mann–Whitney U
+"Male sex, n (%)",215 (57.0),174 (59.8),41 (47.7),0.046,χ²
+"Emergency surgery, n (%)",51 (13.5),38 (13.1),13 (15.1),0.624,χ²
+"Preoperative hypertension, n (%)",149 (39.5),130 (44.7),19 (22.1),<0.001,χ²
+"Preoperative diabetes, n (%)",50 (13.3),40 (13.7),10 (11.6),0.611,χ²
+"ASA physical status, n (%)",,,,0.039,χ² (expected < 5 in some cells)
+    1,75 (19.9),49 (16.8),26 (30.2),,
+    2,233 (61.8),188 (64.6),45 (52.3),,
+    3,53 (14.1),39 (13.4),14 (16.3),,
+    4,2 (0.5),2 (0.7),0 (0.0),,
+    Missing,14 (3.7),13 (4.5),1 (1.2),,
+"Department, n (%)",,,,0.045,χ² (expected < 5 in some cells)
+    General surgery,224 (59.4),183 (62.9),41 (47.7),,
+    Gynecology,23 (6.1),15 (5.2),8 (9.3),,
+    Thoracic surgery,122 (32.4),86 (29.6),36 (41.9),,
+    Urology,8 (2.1),7 (2.4),1 (1.2),,
+"Surgical approach, n (%)",,,,0.231,χ²
+    Open,158 (41.9),128 (44.0),30 (34.9),,
+    Videoscopic,193 (51.2),142 (48.8),51 (59.3),,
+    Robotic,26 (6.9),21 (7.2),5 (5.8),,

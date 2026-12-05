@@ -1,0 +1,10 @@
+{
+  "source": "VitalDB open dataset (https://vitaldb.net)",
+  "license": "CC BY 4.0",
+  "downloaded_on": "2026-12-05",
+  "n_cases_table": 6388,
+  "n_track_rows": 486449,
+  "seed": 42,
+  "cohort_size": 400,
+  "grid_seconds": 2
+}

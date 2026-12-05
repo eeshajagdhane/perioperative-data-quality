@@ -1,0 +1,6 @@
+step,n_remaining,n_excluded
+All cases in VitalDB open dataset,6388,0
+Age >= 18 years,6331,57
+General anesthesia (ane_type == 'General'),5989,342
+Has arterial BP track (Solar8000/ART_MBP),3654,2335
+"Random sample (n=400, seed=42)",400,3254

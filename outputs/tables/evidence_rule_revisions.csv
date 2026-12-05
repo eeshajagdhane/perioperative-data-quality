@@ -1,0 +1,4 @@
+metric,value
+pct_valid_readings_pp_below_5,0.32
+pct_map_below_65_readings_pp_below_5,2.26
+pct_clean_in_window_map_below_40,0.14

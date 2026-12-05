@@ -1,0 +1,19 @@
+caseid,rule_id,field,original_value,new_value,action
+406,C06,asa,,,kept missing (not imputed)
+649,C06,asa,,,kept missing (not imputed)
+808,C10,opend,15193.0,15193.0,no change: op ends after anesthesia end
+1237,C06,asa,,,kept missing (not imputed)
+2373,C06,asa,,,kept missing (not imputed)
+2602,C06,asa,,,kept missing (not imputed)
+2924,C06,asa,,,kept missing (not imputed)
+2993,C06,asa,,,kept missing (not imputed)
+3101,C06,asa,,,kept missing (not imputed)
+3101,C12,aneend,19519.0,19519.0,no change: metrics already capped at recording end
+3184,C06,asa,,,kept missing (not imputed)
+3567,C06,asa,,,kept missing (not imputed)
+3928,C07,asa,6.0,,set to missing: ASA VI unverifiable
+4959,C11,aneend,110709.0,24254.0,replaced by recording end (caseend)
+4959,C12,aneend,110709.0,110709.0,no change: metrics already capped at recording end
+5571,C06,asa,,,kept missing (not imputed)
+5572,C06,asa,,,kept missing (not imputed)
+6297,C06,asa,,,kept missing (not imputed)
